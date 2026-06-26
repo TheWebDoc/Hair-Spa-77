@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Urban Hair Spa"
+version = "1.0.0"
+id = "artifacts/urban-hair"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25769
+
+[services.development]
+run = "pnpm --filter @workspace/urban-hair run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/urban-hair", "run", "build" ]
+publicDir = "artifacts/urban-hair/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25769"
+BASE_PATH = "/"

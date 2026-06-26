@@ -1,0 +1,163 @@
+import { Layout } from "@/components/layout/Layout";
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
+import { useListServices, getListServicesQueryKey } from "@workspace/api-client-react";
+import heroImg from "@/assets/images/hero.png";
+import treatmentImg from "@/assets/images/treatment.png";
+
+export default function Home() {
+  const { data: services } = useListServices({
+    query: { queryKey: getListServicesQueryKey() }
+  });
+
+  const featuredServices = services?.filter(s => s.featured) || [];
+
+  return (
+    <Layout>
+      {/* Hero Section */}
+      <section className="relative min-h-[90dvh] flex items-center pt-20">
+        <div className="absolute inset-0 z-0">
+          <img 
+            src={heroImg} 
+            alt="Luxurious Moroccan-inspired hair spa interior" 
+            className="w-full h-full object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-background/40 backdrop-blur-[2px]"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/60 to-transparent"></div>
+        </div>
+
+        <div className="container mx-auto px-6 md:px-12 relative z-10">
+          <div className="max-w-2xl animate-in fade-in slide-in-from-bottom-8 duration-1000">
+            <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-6 block">
+              Toronto's Luxury Hair Retreat
+            </span>
+            <h1 className="text-5xl md:text-7xl font-serif text-foreground leading-[1.1] mb-8">
+              Treat your hair as something to be nurtured.
+            </h1>
+            <p className="text-lg text-foreground/80 mb-10 max-w-xl leading-relaxed">
+              A calm, sensorial retreat where craft and care come first. We specialize in healthy, organic, and restorative hair treatments in the heart of Cabbagetown.
+            </p>
+            <div className="flex flex-wrap gap-4">
+              <Link href="/booking">
+                <Button className="rounded-none bg-primary hover:bg-secondary text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
+                  Book an Appointment
+                </Button>
+              </Link>
+              <Link href="/services">
+                <Button variant="outline" className="rounded-none border-primary text-primary hover:bg-primary hover:text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
+                  Explore Treatments
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Philosophy Section */}
+      <section className="py-24 md:py-32 bg-background relative overflow-hidden">
+        <div className="container mx-auto px-6 md:px-12">
+          <div className="flex flex-col md:flex-row items-center gap-16 md:gap-24">
+            <div className="w-full md:w-1/2 relative">
+              <div className="aspect-[4/5] relative z-10 overflow-hidden shadow-2xl">
+                <img 
+                  src={treatmentImg} 
+                  alt="Organic hair treatment process" 
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="absolute -bottom-8 -left-8 w-2/3 aspect-square bg-accent z-0"></div>
+              <div className="absolute -top-8 -right-8 w-1/2 aspect-square border border-secondary/30 z-20"></div>
+            </div>
+            <div className="w-full md:w-1/2">
+              <span className="text-primary font-medium tracking-widest uppercase text-sm mb-4 block">
+                Our Philosophy
+              </span>
+              <h2 className="text-4xl md:text-5xl font-serif text-foreground mb-8 leading-tight">
+                Never Clinical. Always Restorative.
+              </h2>
+              <div className="space-y-6 text-foreground/70 leading-relaxed text-lg font-light">
+                <p>
+                  Urban Hair was born from a simple belief: hair care should be an act of self-care. We've moved away from the clinical, rushed salon experience to create a Moroccan-inspired sanctuary.
+                </p>
+                <p>
+                  Our signature treatments—Nanoplastia, Hair Botox, and Keratin—are performed using premium organic ingredients that restore your hair from the inside out, leaving it visibly healthier, stronger, and effortlessly beautiful.
+                </p>
+              </div>
+              <div className="mt-10">
+                <Link href="/about" className="inline-flex items-center text-secondary hover:text-primary font-medium uppercase tracking-widest text-sm transition-colors group">
+                  Read Our Story 
+                  <span className="ml-2 transition-transform group-hover:translate-x-1">→</span>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Signature Treatments */}
+      <section className="py-24 md:py-32 bg-accent/30">
+        <div className="container mx-auto px-6 md:px-12">
+          <div className="text-center max-w-2xl mx-auto mb-20">
+            <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-4 block">
+              The Experience
+            </span>
+            <h2 className="text-4xl md:text-5xl font-serif text-primary mb-6">Signature Treatments</h2>
+            <p className="text-foreground/70">
+              Transformative treatments designed to restore health, shine, and manageability to your hair.
+            </p>
+          </div>
+
+          {featuredServices.length > 0 ? (
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {featuredServices.map((service, i) => (
+                <div key={service.id} className="bg-card p-10 shadow-sm hover:shadow-xl transition-shadow duration-500 border border-border group animate-in fade-in slide-in-from-bottom-4" style={{ animationDelay: `${i * 100}ms`}}>
+                  <div className="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center mb-8 group-hover:bg-secondary group-hover:text-white transition-colors duration-300">
+                    <span className="font-serif text-xl">{i + 1}</span>
+                  </div>
+                  <h3 className="text-2xl font-serif text-primary mb-4">{service.name}</h3>
+                  <p className="text-foreground/70 mb-6 line-clamp-3 font-light leading-relaxed">
+                    {service.description}
+                  </p>
+                  <div className="flex items-center justify-between mt-auto pt-6 border-t border-border">
+                    <span className="text-sm font-medium text-foreground">
+                      {service.priceFrom ? `From ${service.priceFrom}` : "Price varies"}
+                    </span>
+                    <span className="text-sm text-foreground/50">
+                      {service.duration || "Duration varies"}
+                    </span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          ) : (
+             <div className="text-center text-muted-foreground">Loading treatments...</div>
+          )}
+
+          <div className="text-center mt-16">
+            <Link href="/services">
+              <Button variant="outline" className="rounded-none border-primary text-primary hover:bg-primary hover:text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
+                View Full Menu
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-24 bg-primary text-primary-foreground relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
+        <div className="container mx-auto px-6 md:px-12 text-center relative z-10">
+          <h2 className="text-4xl md:text-6xl font-serif mb-8 text-white">Ready for a transformation?</h2>
+          <p className="text-primary-foreground/80 max-w-xl mx-auto mb-10 text-lg">
+            Experience the ultimate in hair care and relaxation. Appointments are highly recommended to ensure we can provide the dedicated attention your hair deserves.
+          </p>
+          <Link href="/booking">
+            <Button className="rounded-none bg-white hover:bg-secondary text-primary hover:text-white tracking-widest uppercase text-sm px-10 py-6 h-auto transition-all duration-300">
+              Book Your Retreat
+            </Button>
+          </Link>
+        </div>
+      </section>
+    </Layout>
+  );
+}

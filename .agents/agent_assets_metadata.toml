@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "hxP3PnodTIQ_QKD9dXSgn"
+uri = "file://artifacts/urban-hair/src/assets/images/hero.png"
+type = "image"
+title = "Spa Interior"
+
+[[generated]]
+id = "CMupeaC0jG8gPKJ59vIWL"
+uri = "file://artifacts/urban-hair/src/assets/images/about.png"
+type = "image"
+title = "Treatment Room"
+
+[[generated]]
+id = "uyCPUKOw_xaWSI6pyme_Z"
+uri = "file://artifacts/urban-hair/src/assets/images/treatment.png"
+type = "image"
+title = "Hair Treatment"
+
+[[generated]]
+id = "NnFLFOkNvLt0j1qC2dtGT"
+uri = "file://artifacts/urban-hair/src/assets/images/texture.png"
+type = "image"
+title = "Moroccan Texture"
