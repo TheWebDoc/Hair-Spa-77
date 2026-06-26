@@ -12,7 +12,7 @@ router.get("/services", async (_req, res): Promise<void> => {
   const services = await db
     .select()
     .from(servicesTable)
-    .orderBy(servicesTable.category, servicesTable.id);
+    .orderBy(servicesTable.sortOrder, servicesTable.id);
   res.json(ListServicesResponse.parse(services));
 });
 
@@ -24,7 +24,7 @@ router.get("/services/categories", async (_req, res): Promise<void> => {
     })
     .from(servicesTable)
     .groupBy(servicesTable.category)
-    .orderBy(servicesTable.category);
+    .orderBy(sql`min(${servicesTable.sortOrder})`);
   res.json(ListServiceCategoriesResponse.parse(rows));
 });
 

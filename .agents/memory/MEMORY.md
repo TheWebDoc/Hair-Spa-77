@@ -1,0 +1,1 @@
+- [Services menu seed](services-menu-seed.md) — menu data lives in lib/db/src/seed.ts; edit it + run db seed, never one-off SQL; ordering via sortOrder.

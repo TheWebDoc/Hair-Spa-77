@@ -78,10 +78,10 @@ export default function Booking() {
               </div>
               <h1 className="text-4xl font-serif text-primary mb-4">Request Received</h1>
               <p className="text-lg text-foreground/70 font-light mb-8 max-w-lg mx-auto">
-                Thank you for choosing Urban Hair. We have received your booking request and will contact you shortly to confirm your appointment time.
+                Thank you for choosing Hair Spa 77. We have received your booking request and will contact you shortly to confirm your appointment time.
               </p>
               <Link href="/">
-                <Button className="rounded-none bg-primary hover:bg-secondary text-white uppercase tracking-widest text-sm px-8 py-6 h-auto">
+                <Button className="rounded-none bg-secondary hover:bg-primary text-white uppercase tracking-widest text-sm px-8 py-6 h-auto">
                   Return to Home
                 </Button>
               </Link>
@@ -188,7 +188,7 @@ export default function Booking() {
                     <Button 
                       type="submit" 
                       disabled={isPending}
-                      className="w-full md:w-auto rounded-none bg-primary hover:bg-secondary text-white uppercase tracking-widest text-sm px-12 py-6 h-auto disabled:opacity-50"
+                      className="w-full md:w-auto rounded-none bg-secondary hover:bg-primary text-white uppercase tracking-widest text-sm px-12 py-6 h-auto disabled:opacity-50"
                     >
                       {isPending ? "Submitting..." : "Submit Request"}
                     </Button>

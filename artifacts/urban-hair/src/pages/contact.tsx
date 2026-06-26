@@ -52,7 +52,7 @@ export default function Contact() {
             </span>
             <h1 className="text-5xl font-serif text-primary mb-6">Visit Our Sanctuary</h1>
             <p className="text-foreground/70 font-light max-w-2xl mx-auto">
-              We look forward to welcoming you to Urban Hair. Whether you have questions about our treatments or need assistance booking, our team is here to help.
+              We look forward to welcoming you to Hair Spa 77. Whether you have questions about our treatments or need assistance booking, our team is here to help.
             </p>
           </div>
 
@@ -146,7 +146,7 @@ export default function Contact() {
                   <Button 
                     type="submit" 
                     disabled={isPending}
-                    className="rounded-none bg-primary hover:bg-secondary text-white uppercase tracking-widest text-sm px-10 py-6 h-auto disabled:opacity-50"
+                    className="rounded-none bg-secondary hover:bg-primary text-white uppercase tracking-widest text-sm px-10 py-6 h-auto disabled:opacity-50"
                   >
                     {isPending ? "Sending..." : "Send Message"}
                   </Button>

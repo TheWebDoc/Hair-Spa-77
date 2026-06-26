@@ -23,7 +23,7 @@ export default function About() {
             Craft. Care. Sanctuary.
           </h1>
           <p className="text-lg text-primary-foreground/80 leading-relaxed">
-            Urban Hair is a high-end hair spa for people who treat their hair as something to be nurtured. We believe that true beauty stems from health, and our approach is rooted in organic, restorative care.
+            Hair Spa 77 is a high-end hair spa for people who treat their hair as something to be nurtured. We believe that true beauty stems from health, and our approach is rooted in organic, restorative care.
           </p>
         </div>
       </section>
@@ -38,7 +38,7 @@ export default function About() {
               </h2>
               <div className="space-y-6 text-foreground/70 leading-relaxed font-light text-lg">
                 <p>
-                  Located in the heart of Toronto's historic Cabbagetown, Urban Hair was designed to be a sensorial retreat. We drew inspiration from Moroccan spa culture—where warmth, intention, and natural ingredients take center stage.
+                  Located in the heart of Toronto's historic Cabbagetown, Hair Spa 77 was designed to be a sensorial retreat. We drew inspiration from Moroccan spa culture—where warmth, intention, and natural ingredients take center stage.
                 </p>
                 <p>
                   We noticed that traditional salons often felt rushed, loud, and clinical. We wanted to create the exact opposite: a calm, grounded environment where you can truly exhale while we restore your hair to its healthiest state.

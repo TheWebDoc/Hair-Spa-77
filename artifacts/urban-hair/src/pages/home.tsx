@@ -39,7 +39,7 @@ export default function Home() {
             </p>
             <div className="flex flex-wrap gap-4">
               <Link href="/booking">
-                <Button className="rounded-none bg-primary hover:bg-secondary text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
+                <Button className="rounded-none bg-secondary hover:bg-primary text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
                   Book an Appointment
                 </Button>
               </Link>
@@ -69,7 +69,7 @@ export default function Home() {
               <div className="absolute -top-8 -right-8 w-1/2 aspect-square border border-secondary/30 z-20"></div>
             </div>
             <div className="w-full md:w-1/2">
-              <span className="text-primary font-medium tracking-widest uppercase text-sm mb-4 block">
+              <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-4 block">
                 Our Philosophy
               </span>
               <h2 className="text-4xl md:text-5xl font-serif text-foreground mb-8 leading-tight">
@@ -77,7 +77,7 @@ export default function Home() {
               </h2>
               <div className="space-y-6 text-foreground/70 leading-relaxed text-lg font-light">
                 <p>
-                  Urban Hair was born from a simple belief: hair care should be an act of self-care. We've moved away from the clinical, rushed salon experience to create a Moroccan-inspired sanctuary.
+                  Hair Spa 77 was born from a simple belief: hair care should be an act of self-care. We've moved away from the clinical, rushed salon experience to create a Moroccan-inspired sanctuary.
                 </p>
                 <p>
                   Our signature treatments—Nanoplastia, Hair Botox, and Keratin—are performed using premium organic ingredients that restore your hair from the inside out, leaving it visibly healthier, stronger, and effortlessly beautiful.

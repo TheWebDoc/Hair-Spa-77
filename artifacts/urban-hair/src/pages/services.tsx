@@ -82,8 +82,8 @@ export default function Services() {
                           
                           <div className="flex flex-col items-start md:items-end min-w-[120px] pt-2 md:pt-0">
                             {service.priceFrom && (
-                              <span className="text-lg font-medium text-primary mb-1">
-                                From {service.priceFrom}
+                              <span className="text-lg font-medium text-secondary mb-1">
+                                {service.priceFrom === "Free" ? "Free" : `From ${service.priceFrom}`}
                               </span>
                             )}
                             {service.duration && (
@@ -92,7 +92,7 @@ export default function Services() {
                               </span>
                             )}
                             <Link href={`/booking?category=${encodeURIComponent(group.category)}`} className="mt-4 w-full md:w-auto">
-                              <Button variant="outline" className="w-full rounded-none border-primary text-primary hover:bg-primary hover:text-white uppercase tracking-widest text-xs h-auto py-2">
+                              <Button className="w-full rounded-none bg-secondary text-white hover:bg-primary uppercase tracking-widest text-xs h-auto py-2">
                                 Book
                               </Button>
                             </Link>

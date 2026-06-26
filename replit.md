@@ -1,6 +1,8 @@
-# Urban Hair Spa
+# Hair Spa 77
 
-A luxury hair spa website for Urban Hair, a salon in Toronto's Cabbagetown, with online service browsing, appointment booking, and contact — replacing the old hairspa77.com site.
+A luxury hair spa website for Hair Spa 77, a salon in Toronto's Cabbagetown, with online service browsing, appointment booking, and contact — a refreshed site for the hairspa77.com business.
+
+> Note: the artifact dir/slug is still `urban-hair` (internal only; all user-facing branding is "Hair Spa 77"). The salon's real Instagram (@urban_hair.ca) and email (urbanhairto@gmail.com) are kept as functional contact channels.
 
 ## Run & Operate
 
@@ -33,12 +35,12 @@ A luxury hair spa website for Urban Hair, a salon in Toronto's Cabbagetown, with
 ## Architecture decisions
 
 - Contract-first: endpoints defined in OpenAPI, then hooks + Zod schemas generated via codegen. Server validates with the generated Zod schemas; client uses the generated React Query hooks.
-- Services/categories are stored in the DB and seeded (11 services across 5 categories), so the menu is data-driven rather than hardcoded.
+- Services/categories are stored in the DB and seeded (27 real services across 7 categories, pulled from hairspa77.com with prices), so the menu is data-driven rather than hardcoded. A `sortOrder` integer column on `services` controls both category order (categories sorted by `min(sort_order)`) and service order within a category — alphabetical category order is NOT used.
 - Bookings and contact messages persist to Postgres.
 
 ## Product
 
-Pages: Home, About (Our Story), Services (Treatments), Booking, Contact, FAQ. Service categories: Hair Treatments (Nanoplastia, Hair Botox, Keratin — featured), Curly Hair, Precision Cutting, Hair Coloring, Healthy/Vegan. Moroccan-inspired palette (jade green, terracotta/orange, cream/black/white), mobile responsive.
+Pages: Home, About (Our Story), Services (Treatments), Booking, Contact, FAQ. Service categories (in order): Signature Treatments (Nanoplastia, Hair Botox, Keratin — featured), Haircuts & Styling, Wash/Blow Dry & Updos, Hair Coloring, Specialty Services, Hair Extensions, Consultation. Palette is black + orange (`--secondary` orange ≈ HSL 25 82% 53%): orange dominates CTAs/buttons, the footer, accents and eyebrows; near-black for headings/body and dark feature sections. Mobile responsive.
 
 Business details: 200A Carlton St, Toronto ON M5A 2L1 (Cabbagetown); Cell 647-995-5467, Work 647-438-8115; urbanhairto@gmail.com, hairspa77@gmail.com; Instagram @urban_hair.ca; Hours Mon closed, Tue/Thu/Fri/Sat 10-6, Wed by appointment, Sun 11-3.
 
