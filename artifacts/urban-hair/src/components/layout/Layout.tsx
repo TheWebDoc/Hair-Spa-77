@@ -124,9 +124,6 @@ export function Layout({ children }: { children: ReactNode }) {
               <p className="pt-2">Cell: 647-995-5467</p>
               <p>Work: 647-438-8115</p>
               <p className="pt-2">
-                <a href="mailto:urbanhairto@gmail.com" className="hover:text-primary transition-colors">urbanhairto@gmail.com</a>
-              </p>
-              <p>
                 <a href="mailto:hairspa77@gmail.com" className="hover:text-primary transition-colors">hairspa77@gmail.com</a>
               </p>
             </address>
@@ -147,8 +144,8 @@ export function Layout({ children }: { children: ReactNode }) {
             <h4 className="font-serif text-lg mb-6 text-white">Connect</h4>
             <ul className="text-sm text-white/80 space-y-3">
               <li>
-                <a href="https://www.instagram.com/urban_hair.ca" target="_blank" rel="noreferrer" className="hover:text-primary transition-colors flex items-center gap-2">
-                  Instagram @urban_hair.ca
+                <a href="mailto:hairspa77@gmail.com" className="hover:text-primary transition-colors">
+                  Email Us
                 </a>
               </li>
               <li className="pt-4">

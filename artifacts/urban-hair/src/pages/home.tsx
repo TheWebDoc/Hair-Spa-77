@@ -2,8 +2,6 @@ import { Layout } from "@/components/layout/Layout";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { useListServices, getListServicesQueryKey } from "@workspace/api-client-react";
-import heroImg from "@/assets/images/hero.png";
-import treatmentImg from "@/assets/images/treatment.png";
 
 export default function Home() {
   const { data: services } = useListServices({
@@ -15,15 +13,12 @@ export default function Home() {
   return (
     <Layout>
       {/* Hero Section */}
-      <section className="relative min-h-[90dvh] flex items-center pt-20">
+      <section className="relative min-h-[90dvh] flex items-center pt-20 overflow-hidden bg-background">
         <div className="absolute inset-0 z-0">
-          <img 
-            src={heroImg} 
-            alt="Luxurious Moroccan-inspired hair spa interior" 
-            className="w-full h-full object-cover object-center"
-          />
-          <div className="absolute inset-0 bg-background/40 backdrop-blur-[2px]"></div>
-          <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/60 to-transparent"></div>
+          <div className="absolute -top-24 -right-24 w-[40rem] h-[40rem] rounded-full bg-jade/10 blur-3xl"></div>
+          <div className="absolute -bottom-32 -left-32 w-[34rem] h-[34rem] rounded-full bg-secondary/10 blur-3xl"></div>
+          <div className="absolute top-1/4 right-12 hidden lg:block w-48 h-48 border border-jade/30 rotate-12"></div>
+          <div className="absolute bottom-24 right-1/3 hidden lg:block w-24 h-24 bg-secondary/15"></div>
         </div>
 
         <div className="container mx-auto px-6 md:px-12 relative z-10">
@@ -58,14 +53,15 @@ export default function Home() {
         <div className="container mx-auto px-6 md:px-12">
           <div className="flex flex-col md:flex-row items-center gap-16 md:gap-24">
             <div className="w-full md:w-1/2 relative">
-              <div className="aspect-[4/5] relative z-10 overflow-hidden shadow-2xl">
-                <img 
-                  src={treatmentImg} 
-                  alt="Organic hair treatment process" 
-                  className="w-full h-full object-cover"
-                />
+              <div className="aspect-[4/5] relative z-10 overflow-hidden shadow-2xl bg-primary flex items-center justify-center p-12">
+                <div className="absolute inset-0 opacity-15 bg-[radial-gradient(circle_at_30%_20%,_var(--tw-gradient-stops))] from-secondary via-transparent to-transparent"></div>
+                <div className="absolute inset-0 opacity-15 bg-[radial-gradient(circle_at_80%_90%,_var(--tw-gradient-stops))] from-jade via-transparent to-transparent"></div>
+                <blockquote className="relative z-10 text-center">
+                  <p className="font-serif text-3xl md:text-4xl text-white leading-snug">"Hair care should be an act of self-care."</p>
+                  <footer className="mt-8 text-secondary uppercase tracking-widest text-xs">Hair Spa 77</footer>
+                </blockquote>
               </div>
-              <div className="absolute -bottom-8 -left-8 w-2/3 aspect-square bg-accent z-0"></div>
+              <div className="absolute -bottom-8 -left-8 w-2/3 aspect-square bg-jade z-0"></div>
               <div className="absolute -top-8 -right-8 w-1/2 aspect-square border border-secondary/30 z-20"></div>
             </div>
             <div className="w-full md:w-1/2">

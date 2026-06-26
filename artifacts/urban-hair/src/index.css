@@ -28,6 +28,9 @@
   --color-secondary-foreground: hsl(var(--secondary-foreground));
   --color-secondary-border: var(--secondary-border);
 
+  --color-jade: hsl(var(--jade));
+  --color-jade-foreground: hsl(var(--jade-foreground));
+
   --color-muted: hsl(var(--muted));
   --color-muted-foreground: hsl(var(--muted-foreground));
   --color-muted-border: var(--muted-border);
@@ -107,11 +110,14 @@
   --secondary: 25 82% 53%;
   --secondary-foreground: 0 0% 100%;
 
+  --jade: 158 54% 27%;
+  --jade-foreground: 0 0% 100%;
+
   --muted: 0 0% 96%;
   --muted-foreground: 0 0% 40%;
 
-  --accent: 25 85% 95%;
-  --accent-foreground: 25 82% 40%;
+  --accent: 158 38% 93%;
+  --accent-foreground: 158 54% 22%;
 
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
@@ -164,6 +170,9 @@
 
   --secondary: 0 0% 96%;
   --secondary-foreground: 0 0% 7%;
+
+  --jade: 158 45% 45%;
+  --jade-foreground: 0 0% 7%;
 
   --muted: 0 0% 16%;
   --muted-foreground: 0 0% 65%;

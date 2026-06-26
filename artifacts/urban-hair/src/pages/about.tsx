@@ -1,19 +1,14 @@
 import { Layout } from "@/components/layout/Layout";
 import { Link } from "wouter";
-import aboutImg from "@/assets/images/about.png";
-import textureImg from "@/assets/images/texture.png";
 
 export default function About() {
   return (
     <Layout>
       {/* Hero Section */}
       <section className="pt-32 pb-20 bg-primary text-primary-foreground relative overflow-hidden">
-        <div className="absolute inset-0 z-0 opacity-20 mix-blend-overlay">
-          <img 
-            src={textureImg} 
-            alt="Moroccan texture" 
-            className="w-full h-full object-cover"
-          />
+        <div className="absolute inset-0 z-0">
+          <div className="absolute -top-24 -left-24 w-[34rem] h-[34rem] rounded-full bg-jade/20 blur-3xl"></div>
+          <div className="absolute -bottom-24 -right-24 w-[30rem] h-[30rem] rounded-full bg-secondary/20 blur-3xl"></div>
         </div>
         <div className="container mx-auto px-6 md:px-12 relative z-10 text-center max-w-3xl">
           <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-6 block">
@@ -45,14 +40,15 @@ export default function About() {
                 </p>
               </div>
             </div>
-            <div className="w-full md:w-1/2">
-              <div className="aspect-[3/4] relative z-10 overflow-hidden shadow-2xl">
-                <img 
-                  src={aboutImg} 
-                  alt="Serene treatment room" 
-                  className="w-full h-full object-cover hover:scale-105 transition-transform duration-1000"
-                />
+            <div className="w-full md:w-1/2 relative">
+              <div className="aspect-[3/4] relative z-10 overflow-hidden shadow-2xl bg-jade flex items-center justify-center p-12">
+                <div className="absolute inset-0 opacity-15 bg-[radial-gradient(circle_at_70%_20%,_var(--tw-gradient-stops))] from-secondary via-transparent to-transparent"></div>
+                <blockquote className="relative z-10 text-center">
+                  <p className="font-serif text-3xl md:text-4xl text-white leading-snug">"A calm, grounded place to truly exhale."</p>
+                  <footer className="mt-8 text-white/80 uppercase tracking-widest text-xs">Cabbagetown, Toronto</footer>
+                </blockquote>
               </div>
+              <div className="absolute -bottom-6 -right-6 w-1/2 aspect-square border border-secondary/40 z-0"></div>
             </div>
           </div>
         </div>
@@ -70,7 +66,7 @@ export default function About() {
               </p>
             </div>
             <div className="p-8 border border-border bg-card">
-              <span className="text-secondary font-serif text-5xl block mb-6 opacity-50">02</span>
+              <span className="text-jade font-serif text-5xl block mb-6 opacity-70">02</span>
               <h3 className="text-xl font-serif text-primary mb-4">Restorative Focus</h3>
               <p className="text-foreground/70 font-light leading-relaxed">
                 Our treatments—like Nanoplastia and Hair Botox—are designed to rebuild the hair shaft, not just coat it. We focus on long-term health over quick, damaging fixes.

@@ -78,9 +78,6 @@ export default function Contact() {
                     <p>Cell: 647-995-5467</p>
                     <p>Work: 647-438-8115</p>
                     <p className="pt-2">
-                      <a href="mailto:urbanhairto@gmail.com" className="hover:text-secondary transition-colors underline underline-offset-4">urbanhairto@gmail.com</a>
-                    </p>
-                    <p>
                       <a href="mailto:hairspa77@gmail.com" className="hover:text-secondary transition-colors underline underline-offset-4">hairspa77@gmail.com</a>
                     </p>
                   </div>

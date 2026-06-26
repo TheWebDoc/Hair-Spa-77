@@ -2,7 +2,7 @@
 
 A luxury hair spa website for Hair Spa 77, a salon in Toronto's Cabbagetown, with online service browsing, appointment booking, and contact — a refreshed site for the hairspa77.com business.
 
-> Note: the artifact dir/slug is still `urban-hair` (internal only; all user-facing branding is "Hair Spa 77"). The salon's real Instagram (@urban_hair.ca) and email (urbanhairto@gmail.com) are kept as functional contact channels.
+> Note: the artifact dir/slug is still `urban-hair` (internal only; all user-facing branding is "Hair Spa 77"). All "Urban Hair" references have been removed — the only contact email is hairspa77@gmail.com, and there is no Instagram link. The site uses NO photographic images by request; visual interest comes from brand-colored panels, gradients, and geometric shapes.
 
 ## Run & Operate
 
@@ -40,9 +40,9 @@ A luxury hair spa website for Hair Spa 77, a salon in Toronto's Cabbagetown, wit
 
 ## Product
 
-Pages: Home, About (Our Story), Services (Treatments), Booking, Contact, FAQ. Service categories (in order): Signature Treatments (Nanoplastia, Hair Botox, Keratin — featured), Haircuts & Styling, Wash/Blow Dry & Updos, Hair Coloring, Specialty Services, Hair Extensions, Consultation. Palette is black + orange (`--secondary` orange ≈ HSL 25 82% 53%): orange dominates CTAs/buttons, the footer, accents and eyebrows; near-black for headings/body and dark feature sections. Mobile responsive.
+Pages: Home, About (Our Story), Services (Treatments), Booking, Contact, FAQ. Service categories (in order): Signature Treatments (Nanoplastia, Hair Botox, Keratin — featured), Haircuts & Styling, Wash/Blow Dry & Updos, Hair Coloring, Specialty Services, Hair Extensions, Consultation. Palette is a three-color system: orange (`--secondary` ≈ HSL 25 82% 53%), jade green (`--jade` ≈ HSL 158 54% 27%), and near-black (`--primary`). Orange dominates CTAs/buttons/footer/eyebrows; jade appears in hero/quote gradients, decorative panels and shapes, and the soft `--accent` section-background tint; near-black for headings/body and dark feature sections. No photographic images — purely color/shape-driven. Mobile responsive.
 
-Business details: 200A Carlton St, Toronto ON M5A 2L1 (Cabbagetown); Cell 647-995-5467, Work 647-438-8115; urbanhairto@gmail.com, hairspa77@gmail.com; Instagram @urban_hair.ca; Hours Mon closed, Tue/Thu/Fri/Sat 10-6, Wed by appointment, Sun 11-3.
+Business details: 200A Carlton St, Toronto ON M5A 2L1 (Cabbagetown); Cell 647-995-5467, Work 647-438-8115; hairspa77@gmail.com (only email; no Instagram); Hours Mon closed, Tue/Thu/Fri/Sat 10-6, Wed by appointment, Sun 11-3.
 
 ## User preferences
 
@@ -51,8 +51,8 @@ _Populate as you build — explicit user instructions worth remembering across s
 ## Gotchas
 
 - Drizzle timestamp columns return `Date` objects, but the generated Zod response schemas expect ISO strings — call `.createdAt.toISOString()` before `.parse()` in route handlers.
-- Frontend image assets live in `artifacts/urban-hair/src/assets/images/` and must be imported with the `@/assets/...` alias (which points to `src`), not `@assets/...`.
 - The font `@import` in `index.css` must precede all other `@import`/statements or PostCSS errors.
+- `--jade`/`--color-jade` are registered theme tokens — use Tailwind classes like `bg-jade`, `text-jade`, `border-jade/30`.
 
 ## Pointers
 
