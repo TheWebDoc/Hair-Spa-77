@@ -8,7 +8,7 @@ const services: InsertService[] = [
     description:
       "Our signature smoothing treatment. A blend of Amino and Tanino acids deeply nourishes and revitalizes hair from within — smoothing, glossing, and de-frizzing without harsh chemicals. Results last 4–6+ months.",
     duration: "1 hr 15 min",
-    priceFrom: "$175",
+    priceFrom: "$220",
     featured: true,
     sortOrder: 10,
   },
@@ -18,7 +18,7 @@ const services: InsertService[] = [
     description:
       "A deep-conditioning treatment that repairs and rejuvenates each strand. Ideal for dry, frizzy, or damaged hair — restoring softness and shine (no actual Botox involved).",
     duration: "1 hr 15 min",
-    priceFrom: "$175",
+    priceFrom: "$220",
     featured: true,
     sortOrder: 11,
   },
@@ -28,7 +28,7 @@ const services: InsertService[] = [
     description:
       "Reduces frizz and dramatically improves manageability for smoother, more polished hair. Typically recommended every 3–6 months.",
     duration: "1 hr 15 min",
-    priceFrom: "$175",
+    priceFrom: "$220",
     featured: true,
     sortOrder: 12,
   },
