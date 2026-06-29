@@ -31,6 +31,9 @@
   --color-jade: hsl(var(--jade));
   --color-jade-foreground: hsl(var(--jade-foreground));
 
+  --color-clay: hsl(var(--clay));
+  --color-clay-foreground: hsl(var(--clay-foreground));
+
   --color-muted: hsl(var(--muted));
   --color-muted-foreground: hsl(var(--muted-foreground));
   --color-muted-border: var(--muted-border);
@@ -85,7 +88,7 @@
   --foreground: 0 0% 7%;
   --border: 36 18% 87%;
   --input: 36 18% 87%;
-  --ring: 25 82% 53%;
+  --ring: 158 54% 27%;
 
   --card: 40 50% 99%;
   --card-foreground: 0 0% 7%;
@@ -96,9 +99,9 @@
   --sidebar-border: 0 0% 91%;
   --sidebar-primary: 0 0% 7%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 25 85% 95%;
+  --sidebar-accent: 158 38% 93%;
   --sidebar-accent-foreground: 0 0% 7%;
-  --sidebar-ring: 25 82% 53%;
+  --sidebar-ring: 158 54% 27%;
 
   --popover: 0 0% 100%;
   --popover-foreground: 0 0% 7%;
@@ -107,11 +110,14 @@
   --primary: 0 0% 7%;
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 25 82% 53%;
+  --secondary: 158 54% 27%;
   --secondary-foreground: 0 0% 100%;
 
   --jade: 158 54% 27%;
   --jade-foreground: 0 0% 100%;
+
+  --clay: 25 82% 53%;
+  --clay-foreground: 0 0% 100%;
 
   --muted: 38 28% 93%;
   --muted-foreground: 0 0% 40%;
@@ -146,7 +152,7 @@
   --foreground: 0 0% 96%;
   --border: 0 0% 18%;
   --input: 0 0% 18%;
-  --ring: 25 82% 53%;
+  --ring: 158 45% 45%;
 
   --card: 0 0% 10%;
   --card-foreground: 0 0% 96%;
@@ -155,30 +161,33 @@
   --sidebar: 0 0% 10%;
   --sidebar-foreground: 0 0% 96%;
   --sidebar-border: 0 0% 18%;
-  --sidebar-primary: 25 82% 53%;
+  --sidebar-primary: 158 45% 45%;
   --sidebar-primary-foreground: 0 0% 7%;
   --sidebar-accent: 0 0% 16%;
   --sidebar-accent-foreground: 0 0% 96%;
-  --sidebar-ring: 25 82% 53%;
+  --sidebar-ring: 158 45% 45%;
 
   --popover: 0 0% 10%;
   --popover-foreground: 0 0% 96%;
   --popover-border: 0 0% 18%;
 
-  --primary: 25 82% 53%;
+  --primary: 158 45% 45%;
   --primary-foreground: 0 0% 7%;
 
-  --secondary: 0 0% 96%;
+  --secondary: 158 45% 45%;
   --secondary-foreground: 0 0% 7%;
 
   --jade: 158 45% 45%;
   --jade-foreground: 0 0% 7%;
 
+  --clay: 25 82% 53%;
+  --clay-foreground: 0 0% 100%;
+
   --muted: 0 0% 16%;
   --muted-foreground: 0 0% 65%;
 
   --accent: 0 0% 16%;
-  --accent-foreground: 25 82% 53%;
+  --accent-foreground: 158 45% 45%;
 
   --destructive: 0 60% 50%;
   --destructive-foreground: 0 0% 100%;
@@ -188,10 +197,21 @@
   * {
     @apply border-border;
   }
+  html {
+    scroll-behavior: smooth;
+  }
   body {
     @apply font-sans antialiased bg-background text-foreground;
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-serif font-normal;
   }
+}
+
+@utility no-scrollbar {
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }

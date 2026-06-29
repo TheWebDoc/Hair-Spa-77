@@ -18,7 +18,7 @@ export default function Home() {
           <div className="absolute -top-24 -right-24 w-[40rem] h-[40rem] rounded-full bg-jade/10 blur-3xl"></div>
           <div className="absolute -bottom-32 -left-32 w-[34rem] h-[34rem] rounded-full bg-secondary/10 blur-3xl"></div>
           <div className="absolute top-1/4 right-12 hidden lg:block w-48 h-48 border border-jade/30 rotate-12"></div>
-          <div className="absolute bottom-24 right-1/3 hidden lg:block w-24 h-24 bg-secondary/15"></div>
+          <div className="absolute bottom-24 right-1/3 hidden lg:block w-24 h-24 bg-clay/20"></div>
         </div>
 
         <div className="container mx-auto px-6 md:px-12 relative z-10">
@@ -218,7 +218,7 @@ export default function Home() {
               },
             ].map((t) => (
               <figure key={t.name} className="bg-card border border-border p-10 flex flex-col">
-                <div className="text-secondary mb-6" aria-hidden="true">
+                <div className="text-clay mb-6" aria-hidden="true">
                   {"★★★★★"}
                 </div>
                 <blockquote className="text-foreground/80 font-light leading-relaxed italic flex-1">

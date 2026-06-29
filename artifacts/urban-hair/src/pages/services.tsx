@@ -1,7 +1,16 @@
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Layout } from "@/components/layout/Layout";
 import { Link } from "wouter";
 import { useListServices, useListServiceCategories, getListServicesQueryKey, getListServiceCategoriesQueryKey } from "@workspace/api-client-react";
 import { Button } from "@/components/ui/button";
+
+function slugify(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/&/g, "and")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
+}
 
 export default function Services() {
   const { data: categories, isLoading: loadingCategories } = useListServiceCategories({ 
@@ -13,10 +22,41 @@ export default function Services() {
 
   const isLoading = loadingCategories || loadingServices;
 
-  const groupedServices = categories?.map(cat => ({
-    ...cat,
-    items: services?.filter(s => s.category === cat.category) || []
-  })).filter(cat => cat.items.length > 0) || [];
+  const groupedServices = useMemo(
+    () =>
+      categories?.map(cat => ({
+        ...cat,
+        slug: slugify(cat.category),
+        items: services?.filter(s => s.category === cat.category) || []
+      })).filter(cat => cat.items.length > 0) || [],
+    [categories, services]
+  );
+
+  const [activeSlug, setActiveSlug] = useState<string>("");
+  const sectionRefs = useRef<Record<string, HTMLDivElement | null>>({});
+
+  useEffect(() => {
+    if (!activeSlug && groupedServices.length > 0) {
+      setActiveSlug(groupedServices[0].slug);
+    }
+  }, [groupedServices, activeSlug]);
+
+  useEffect(() => {
+    if (groupedServices.length === 0) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible[0]?.target instanceof HTMLElement) {
+          setActiveSlug(visible[0].target.id);
+        }
+      },
+      { rootMargin: "-180px 0px -65% 0px", threshold: 0 }
+    );
+    Object.values(sectionRefs.current).forEach((el) => el && observer.observe(el));
+    return () => observer.disconnect();
+  }, [groupedServices]);
 
   return (
     <Layout>
@@ -34,7 +74,31 @@ export default function Services() {
         </div>
       </section>
 
-      <section className="pb-32 bg-background">
+      {/* Sticky category navigation */}
+      {!isLoading && groupedServices.length > 0 && (
+        <nav className="sticky top-[68px] z-30 bg-background/95 backdrop-blur-md border-y border-border">
+          <div className="container mx-auto px-6 md:px-12">
+            <ul className="flex gap-2 md:gap-3 overflow-x-auto py-4 no-scrollbar">
+              {groupedServices.map((group) => (
+                <li key={group.slug} className="shrink-0">
+                  <a
+                    href={`#${group.slug}`}
+                    className={`inline-block whitespace-nowrap px-4 py-2 text-xs uppercase tracking-widest border transition-colors duration-300 ${
+                      activeSlug === group.slug
+                        ? "bg-secondary text-white border-secondary"
+                        : "bg-transparent text-foreground/70 border-border hover:border-secondary hover:text-secondary"
+                    }`}
+                  >
+                    {group.category}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </nav>
+      )}
+
+      <section className="pt-16 pb-32 bg-background">
         <div className="container mx-auto px-6 md:px-12 max-w-4xl">
           {isLoading ? (
             <div className="space-y-12 animate-pulse">
@@ -49,8 +113,13 @@ export default function Services() {
           ) : (
             <div className="space-y-24">
               {groupedServices.map((group) => (
-                <div key={group.category} className="scroll-mt-32">
-                  <div className="border-b border-secondary/30 pb-4 mb-10 flex items-end justify-between">
+                <div
+                  key={group.category}
+                  id={group.slug}
+                  ref={(el) => { sectionRefs.current[group.slug] = el; }}
+                  className="scroll-mt-40"
+                >
+                  <div className="border-b border-jade/30 pb-4 mb-10 flex items-end justify-between">
                     <h2 className="text-3xl font-serif text-primary">{group.category}</h2>
                     <span className="text-sm font-medium tracking-widest text-secondary uppercase">
                       {group.count} {group.count === 1 ? 'Service' : 'Services'}
@@ -70,7 +139,7 @@ export default function Services() {
                             <div className="flex items-center gap-4 mb-3">
                               <h3 className="text-2xl font-serif text-foreground">{service.name}</h3>
                               {service.featured && (
-                                <span className="text-[10px] uppercase tracking-widest bg-secondary/10 text-secondary px-3 py-1 font-medium">
+                                <span className="text-[10px] uppercase tracking-widest bg-clay/10 text-clay px-3 py-1 font-medium">
                                   Signature
                                 </span>
                               )}
