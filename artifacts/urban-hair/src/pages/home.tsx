@@ -146,7 +146,7 @@ export default function Home() {
               },
               {
                 step: "02",
-                title: "A Tailored Ritual",
+                title: "A Tailored Consultation",
                 body: "Your stylist hand-selects organic products and a treatment plan made for your hair — never rushed, never one-size-fits-all.",
               },
               {
