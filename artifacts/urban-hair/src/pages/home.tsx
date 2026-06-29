@@ -58,10 +58,18 @@ export default function Home() {
               <div className="aspect-[4/5] relative z-10 overflow-hidden shadow-2xl bg-primary flex items-center justify-center p-12">
                 <div className="absolute inset-0 opacity-15 bg-[radial-gradient(circle_at_30%_20%,_var(--tw-gradient-stops))] from-secondary via-transparent to-transparent"></div>
                 <div className="absolute inset-0 opacity-15 bg-[radial-gradient(circle_at_80%_90%,_var(--tw-gradient-stops))] from-jade via-transparent to-transparent"></div>
-                <blockquote className="relative z-10 text-center">
-                  <p className="font-serif text-3xl md:text-4xl text-white leading-snug">"Hair care should be an act of self-care."</p>
-                  <footer className="mt-8 text-secondary uppercase tracking-widest text-xs">Hair Spa 77</footer>
-                </blockquote>
+                <div className="relative z-10 text-center w-full">
+                  <span className="text-secondary uppercase tracking-[0.2em] text-xs">Our Signature Rituals</span>
+                  <div className="mt-8 space-y-5">
+                    {["Nanoplastia", "Hair Botox", "Keratin"].map((name) => (
+                      <p key={name} className="font-serif text-3xl md:text-4xl text-white leading-tight">
+                        {name}
+                      </p>
+                    ))}
+                  </div>
+                  <div className="mt-8 mx-auto w-12 h-px bg-secondary/60" />
+                  <p className="mt-6 text-white/70 text-sm font-light tracking-wide">Restorative treatments, made with organic care</p>
+                </div>
               </div>
               <div className="absolute -bottom-8 -left-8 w-2/3 aspect-square bg-jade z-0"></div>
               <div className="absolute -top-8 -right-8 w-1/2 aspect-square border border-secondary/30 z-20"></div>
@@ -196,7 +204,7 @@ export default function Home() {
             <p className="text-foreground/70 font-light mb-8">
               A few notes from the people who trust us with their hair.
             </p>
-            <GoogleReviewsBadge rating={5} count={REVIEWS.length} />
+            <GoogleReviewsBadge rating={5} count={90} />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">

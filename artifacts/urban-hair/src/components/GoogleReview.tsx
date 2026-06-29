@@ -111,7 +111,7 @@ export function GoogleReviewsBadge({ rating = 5, count }: { rating?: number; cou
       <GoogleG className="w-5 h-5" />
       <span className="font-medium text-foreground">{rating.toFixed(1)}</span>
       <Stars rating={Math.round(rating)} />
-      <span className="text-sm text-foreground/60">{count} Google reviews</span>
+      <span className="text-sm text-foreground/60">Based on {count}+ Google reviews</span>
     </div>
   );
 }
