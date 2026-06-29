@@ -22,11 +22,19 @@ const faqs = [
   },
   {
     question: "Do you only do treatments, or do you cut and color as well?",
-    answer: "While we specialize in restorative treatments, we offer a full suite of services including precision cutting, curly hair styling, and expert hair coloring. A healthy foundation makes any cut or color look infinitely better."
+    answer: "While we specialize in restorative treatments, we offer a full suite of services including haircuts and styling, blow dries and updos, full hair coloring, balayage and highlights, and hair extensions. A healthy foundation makes any cut or color look infinitely better."
+  },
+  {
+    question: "How does booking work?",
+    answer: "Simply choose your service on our booking page and send us a request with your preferred day and time. We'll personally reach out within 24 hours to confirm the exact appointment time that works best for both of us. No payment is required to request an appointment, you only pay in-salon after your service."
   },
   {
     question: "What is your cancellation policy?",
     answer: "We kindly request 48 hours' notice for cancellations or rescheduling. Because our specialty treatments require dedicating several hours of our stylists' time exclusively to you, late cancellations affect our ability to accommodate other clients."
+  },
+  {
+    question: "Do you require a deposit?",
+    answer: "Most appointments do not require a deposit. For longer specialty services such as Nanoplastia, full highlights, or extensions, we may request a small deposit to secure your spot, which is applied directly to your final bill. We'll always let you know when we confirm your booking."
   }
 ];
 

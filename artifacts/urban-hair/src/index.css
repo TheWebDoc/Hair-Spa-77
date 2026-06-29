@@ -81,15 +81,15 @@
   --elevate-1: rgba(0,0,0, .03);
   --elevate-2: rgba(0,0,0, .08);
 
-  --background: 0 0% 100%;
+  --background: 38 36% 97%;
   --foreground: 0 0% 7%;
-  --border: 0 0% 89%;
-  --input: 0 0% 89%;
+  --border: 36 18% 87%;
+  --input: 36 18% 87%;
   --ring: 25 82% 53%;
 
-  --card: 0 0% 100%;
+  --card: 40 50% 99%;
   --card-foreground: 0 0% 7%;
-  --card-border: 0 0% 91%;
+  --card-border: 36 20% 90%;
 
   --sidebar: 0 0% 100%;
   --sidebar-foreground: 0 0% 7%;
@@ -113,7 +113,7 @@
   --jade: 158 54% 27%;
   --jade-foreground: 0 0% 100%;
 
-  --muted: 0 0% 96%;
+  --muted: 38 28% 93%;
   --muted-foreground: 0 0% 40%;
 
   --accent: 158 38% 93%;

@@ -90,6 +90,50 @@ export default function Home() {
         </div>
       </section>
 
+      {/* What to Expect */}
+      <section className="py-24 md:py-32 bg-background">
+        <div className="container mx-auto px-6 md:px-12">
+          <div className="text-center max-w-2xl mx-auto mb-16">
+            <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-4 block">
+              Your Visit
+            </span>
+            <h2 className="text-4xl md:text-5xl font-serif text-primary mb-6">What to Expect</h2>
+            <p className="text-foreground/70 font-light">
+              From the moment you arrive, every detail is designed to help you slow down, breathe, and feel cared for.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              {
+                step: "01",
+                title: "A Warm Welcome",
+                body: "Settle in with a warm drink while we talk through your hair, your history, and how you'd like to feel walking out the door.",
+              },
+              {
+                step: "02",
+                title: "A Tailored Ritual",
+                body: "Your stylist hand-selects organic products and a treatment plan made for your hair — never rushed, never one-size-fits-all.",
+              },
+              {
+                step: "03",
+                title: "Lasting Results",
+                body: "Leave with visibly healthier, glossier hair and simple aftercare guidance to keep that just-left-the-spa feeling at home.",
+              },
+            ].map((item) => (
+              <div key={item.step} className="relative bg-card border border-border p-10 overflow-hidden">
+                <div className="absolute -top-6 -right-2 font-serif text-8xl text-jade/10 select-none">{item.step}</div>
+                <div className="relative z-10">
+                  <span className="text-xs uppercase tracking-widest text-secondary font-medium">Step {item.step}</span>
+                  <h3 className="text-2xl font-serif text-primary mt-3 mb-4">{item.title}</h3>
+                  <p className="text-foreground/70 font-light leading-relaxed">{item.body}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Signature Treatments */}
       <section className="py-24 md:py-32 bg-accent/30">
         <div className="container mx-auto px-6 md:px-12">
@@ -135,6 +179,57 @@ export default function Home() {
                 View Full Menu
               </Button>
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="py-24 md:py-32 bg-background">
+        <div className="container mx-auto px-6 md:px-12">
+          <div className="text-center max-w-2xl mx-auto mb-16">
+            <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-4 block">
+              Kind Words
+            </span>
+            <h2 className="text-4xl md:text-5xl font-serif text-primary mb-6">Loved by Our Guests</h2>
+            <p className="text-foreground/70 font-light">
+              A few notes from the people who trust us with their hair.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              {
+                quote:
+                  "I came in with damaged, over-processed hair and left feeling brand new. The Nanoplastia treatment completely transformed it — soft, shiny, and so easy to manage.",
+                name: "Sarah M.",
+                detail: "Nanoplastia",
+              },
+              {
+                quote:
+                  "The most relaxing salon experience I've had in Toronto. They actually listen, and they never rush you. My Hair Botox results lasted for months.",
+                name: "Priya K.",
+                detail: "Hair Botox",
+              },
+              {
+                quote:
+                  "Warm, welcoming, and genuinely skilled. You can tell they care about the health of your hair first. I won't go anywhere else now.",
+                name: "Daniela R.",
+                detail: "Keratin Treatment",
+              },
+            ].map((t) => (
+              <figure key={t.name} className="bg-card border border-border p-10 flex flex-col">
+                <div className="text-secondary mb-6" aria-hidden="true">
+                  {"★★★★★"}
+                </div>
+                <blockquote className="text-foreground/80 font-light leading-relaxed italic flex-1">
+                  "{t.quote}"
+                </blockquote>
+                <figcaption className="mt-8 pt-6 border-t border-border">
+                  <span className="block font-medium text-foreground">{t.name}</span>
+                  <span className="text-xs uppercase tracking-widest text-secondary">{t.detail}</span>
+                </figcaption>
+              </figure>
+            ))}
           </div>
         </div>
       </section>

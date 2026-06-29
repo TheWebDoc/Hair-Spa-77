@@ -13,6 +13,8 @@ export interface Booking {
   phone: string;
   serviceCategory: string;
   /** @nullable */
+  service?: string | null;
+  /** @nullable */
   preferredDate?: string | null;
   /** @nullable */
   preferredTime?: string | null;

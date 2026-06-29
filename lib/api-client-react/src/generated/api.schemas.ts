@@ -37,6 +37,8 @@ export interface Booking {
   phone: string;
   serviceCategory: string;
   /** @nullable */
+  service?: string | null;
+  /** @nullable */
   preferredDate?: string | null;
   /** @nullable */
   preferredTime?: string | null;
@@ -54,6 +56,7 @@ export interface BookingInput {
   phone: string;
   /** @minLength 1 */
   serviceCategory: string;
+  service?: string;
   preferredDate?: string;
   preferredTime?: string;
   notes?: string;

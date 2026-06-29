@@ -105,6 +105,17 @@ export function Layout({ children }: { children: ReactNode }) {
 
       <main className="flex-1 w-full">{children}</main>
 
+      {/* Sticky mobile Book bar */}
+      {location !== "/booking" && !mobileMenuOpen && (
+        <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 p-3 bg-background/95 backdrop-blur-md border-t border-border/60">
+          <Link href="/booking" className="block w-full">
+            <Button className="w-full rounded-none bg-secondary hover:bg-primary text-white tracking-widest uppercase text-sm py-6">
+              Book Appointment
+            </Button>
+          </Link>
+        </div>
+      )}
+
       <footer className="bg-secondary text-white py-20 mt-auto">
         <div className="container mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8">
           <div className="md:col-span-1">

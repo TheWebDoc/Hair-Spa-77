@@ -6,6 +6,7 @@ export const bookingsTable = pgTable("bookings", {
   email: text("email").notNull(),
   phone: text("phone").notNull(),
   serviceCategory: text("service_category").notNull(),
+  service: text("service"),
   preferredDate: text("preferred_date"),
   preferredTime: text("preferred_time"),
   notes: text("notes"),

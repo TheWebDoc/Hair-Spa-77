@@ -15,6 +15,7 @@ export interface BookingInput {
   phone: string;
   /** @minLength 1 */
   serviceCategory: string;
+  service?: string;
   preferredDate?: string;
   preferredTime?: string;
   notes?: string;

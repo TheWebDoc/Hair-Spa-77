@@ -179,6 +179,8 @@ components:
           type: string
         serviceCategory:
           type: string
+        service:
+          type: ["string", "null"]
         preferredDate:
           type: ["string", "null"]
         preferredTime:
@@ -208,6 +210,8 @@ components:
         serviceCategory:
           type: string
           minLength: 1
+        service:
+          type: string
         preferredDate:
           type: string
         preferredTime:

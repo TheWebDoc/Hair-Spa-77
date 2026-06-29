@@ -1,1 +1,1 @@
-- [Services menu seed](services-menu-seed.md) — menu data lives in lib/db/src/seed.ts; edit it + run db seed, never one-off SQL; ordering via sortOrder.
+- [Booking flow & home content](booking-and-home-content.md) — booking stores service+category (block on no match), Monday rejected via local-date parse, home testimonials are placeholders to replace with real Google reviews.

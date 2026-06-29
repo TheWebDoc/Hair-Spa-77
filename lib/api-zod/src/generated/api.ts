@@ -61,6 +61,7 @@ export const CreateBookingBody = zod.object({
   "email": zod.string().email().min(createBookingBodyEmailMin),
   "phone": zod.string().min(createBookingBodyPhoneMin),
   "serviceCategory": zod.string().min(1),
+  "service": zod.string().optional(),
   "preferredDate": zod.string().optional(),
   "preferredTime": zod.string().optional(),
   "notes": zod.string().optional()
@@ -72,6 +73,7 @@ export const CreateBookingResponse = zod.object({
   "email": zod.string(),
   "phone": zod.string(),
   "serviceCategory": zod.string(),
+  "service": zod.string().nullish(),
   "preferredDate": zod.string().nullish(),
   "preferredTime": zod.string().nullish(),
   "notes": zod.string().nullish(),

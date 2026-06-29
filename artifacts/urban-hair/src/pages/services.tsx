@@ -91,7 +91,7 @@ export default function Services() {
                                 {service.duration}
                               </span>
                             )}
-                            <Link href={`/booking?category=${encodeURIComponent(group.category)}`} className="mt-4 w-full md:w-auto">
+                            <Link href={`/booking?service=${encodeURIComponent(service.name)}`} className="mt-4 w-full md:w-auto">
                               <Button className="w-full rounded-none bg-secondary text-white hover:bg-primary uppercase tracking-widest text-xs h-auto py-2">
                                 Book
                               </Button>

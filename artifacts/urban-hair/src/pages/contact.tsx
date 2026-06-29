@@ -152,6 +152,22 @@ export default function Contact() {
             </div>
 
           </div>
+
+          {/* Map */}
+          <div className="mt-16 md:mt-24">
+            <div className="border border-border overflow-hidden shadow-sm">
+              <iframe
+                title="Map to Hair Spa 77 at 200A Carlton St, Toronto"
+                src="https://www.google.com/maps?q=200A%20Carlton%20St%2C%20Toronto%2C%20ON%20M5A%202L1&output=embed"
+                width="100%"
+                height="420"
+                style={{ border: 0 }}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              ></iframe>
+            </div>
+          </div>
         </div>
       </section>
     </Layout>
