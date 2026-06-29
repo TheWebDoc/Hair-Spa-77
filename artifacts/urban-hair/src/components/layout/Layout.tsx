@@ -28,6 +28,13 @@ export function Layout({ children }: { children: ReactNode }) {
     window.scrollTo(0, 0);
   }, [location]);
 
+  const handleNavClick = (href: string) => {
+    setMobileMenuOpen(false);
+    if (location === href) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
+
   return (
     <div className="min-h-[100dvh] flex flex-col w-full selection:bg-secondary selection:text-white">
       <header
@@ -38,7 +45,7 @@ export function Layout({ children }: { children: ReactNode }) {
         }`}
       >
         <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2 group outline-none">
+          <Link href="/" onClick={() => handleNavClick("/")} className="flex items-center gap-2 group outline-none">
             <span className="font-serif text-2xl tracking-wide font-medium text-primary group-hover:text-secondary transition-colors duration-300">
               HAIR SPA 77
             </span>
@@ -50,6 +57,7 @@ export function Layout({ children }: { children: ReactNode }) {
               <Link
                 key={link.href}
                 href={link.href}
+                onClick={() => handleNavClick(link.href)}
                 className={`text-sm tracking-widest uppercase transition-colors duration-300 hover:text-secondary ${
                   location === link.href ? "text-secondary font-medium" : "text-foreground/80"
                 }`}
@@ -86,6 +94,7 @@ export function Layout({ children }: { children: ReactNode }) {
             <Link
               key={link.href}
               href={link.href}
+              onClick={() => handleNavClick(link.href)}
               className={`text-2xl font-serif transition-colors ${
                 location === link.href ? "text-secondary" : "text-foreground"
               }`}
@@ -116,59 +125,79 @@ export function Layout({ children }: { children: ReactNode }) {
         </div>
       )}
 
-      <footer className="bg-secondary text-white py-20 mt-auto">
-        <div className="container mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8">
-          <div className="md:col-span-1">
-            <span className="font-serif text-2xl tracking-wide font-medium mb-6 block text-white">
-              HAIR SPA 77
-            </span>
-            <p className="text-white/80 text-sm leading-relaxed mb-6">
-              A calm, sensorial retreat in Toronto's Cabbagetown where craft and care come first. Specializing in healthy, organic, restorative hair treatments.
-            </p>
-          </div>
-
-          <div>
-            <h4 className="font-serif text-lg mb-6 text-white">Contact</h4>
-            <address className="not-italic text-sm text-white/80 space-y-3">
-              <p>200A Carlton St</p>
-              <p>Toronto ON, M5A 2L1</p>
-              <p className="pt-2">Cell: 647-995-5467</p>
-              <p>Work: 647-438-8115</p>
-              <p className="pt-2">
-                <a href="mailto:hairspa77@gmail.com" className="hover:text-primary transition-colors">hairspa77@gmail.com</a>
+      <footer className="bg-secondary text-white pt-20 pb-10 mt-auto">
+        <div className="container mx-auto px-6 md:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10">
+            {/* Brand + contact */}
+            <div className="lg:col-span-4">
+              <span className="font-serif text-2xl tracking-wide font-medium mb-5 block text-white">
+                HAIR SPA 77
+              </span>
+              <p className="text-white/75 text-sm leading-relaxed mb-6 max-w-xs">
+                A calm, sensorial retreat in Toronto's Cabbagetown where craft and care come first.
               </p>
-            </address>
+              <ul className="text-sm text-white/80 space-y-2">
+                <li>
+                  <a href="tel:+16479955467" className="hover:text-white transition-colors">
+                    (647) 995-5467
+                  </a>
+                </li>
+                <li>
+                  <a href="mailto:hairspa77@gmail.com" className="hover:text-white transition-colors">
+                    hairspa77@gmail.com
+                  </a>
+                </li>
+                <li className="pt-3">
+                  <Link href="/booking" className="inline-block font-medium text-white underline underline-offset-4 hover:text-white/80 transition-colors">
+                    Book Online
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            {/* Hours */}
+            <div className="lg:col-span-3">
+              <h4 className="font-serif text-lg mb-5 text-white">Hours</h4>
+              <ul className="text-sm text-white/80 space-y-2.5">
+                <li className="flex justify-between gap-4"><span>Mon</span> <span>Closed</span></li>
+                <li className="flex justify-between gap-4"><span>Tue</span> <span>10 AM – 6 PM</span></li>
+                <li className="flex justify-between gap-4"><span>Wed</span> <span>By Appt Only</span></li>
+                <li className="flex justify-between gap-4"><span>Thu – Sat</span> <span>10 AM – 6 PM</span></li>
+                <li className="flex justify-between gap-4"><span>Sun</span> <span>11 AM – 3 PM</span></li>
+              </ul>
+            </div>
+
+            {/* Location + map */}
+            <div className="lg:col-span-5">
+              <h4 className="font-serif text-lg mb-5 text-white">Visit Us</h4>
+              <address className="not-italic text-sm text-white/80 mb-4">
+                200A Carlton St, Toronto ON, M5A 2L1 (Cabbagetown)
+              </address>
+              <div className="rounded-lg overflow-hidden border border-white/20">
+                <iframe
+                  title="Map showing Hair Spa 77 at 200A Carlton St, Toronto"
+                  src="https://www.google.com/maps?q=200A%20Carlton%20St%2C%20Toronto%2C%20ON%20M5A%202L1&output=embed"
+                  width="100%"
+                  height="200"
+                  style={{ border: 0, display: "block" }}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=200A%20Carlton%20St%2C%20Toronto%2C%20ON%20M5A%202L1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block mt-3 text-sm text-white underline underline-offset-4 hover:text-white/80 transition-colors"
+              >
+                Open in Google Maps
+              </a>
+            </div>
           </div>
 
-          <div>
-            <h4 className="font-serif text-lg mb-6 text-white">Hours</h4>
-            <ul className="text-sm text-white/80 space-y-3">
-              <li className="flex justify-between"><span>Mon</span> <span>Closed</span></li>
-              <li className="flex justify-between"><span>Tue</span> <span>10 AM – 6 PM</span></li>
-              <li className="flex justify-between"><span>Wed</span> <span>By Appointment Only</span></li>
-              <li className="flex justify-between"><span>Thu - Sat</span> <span>10 AM – 6 PM</span></li>
-              <li className="flex justify-between"><span>Sun</span> <span>11 AM – 3 PM</span></li>
-            </ul>
+          <div className="mt-16 pt-8 border-t border-white/20 text-center md:text-left text-xs text-white/60">
+            <p>&copy; {new Date().getFullYear()} Hair Spa 77. All rights reserved.</p>
           </div>
-
-          <div>
-            <h4 className="font-serif text-lg mb-6 text-white">Connect</h4>
-            <ul className="text-sm text-white/80 space-y-3">
-              <li>
-                <a href="mailto:hairspa77@gmail.com" className="hover:text-primary transition-colors">
-                  Email Us
-                </a>
-              </li>
-              <li className="pt-4">
-                <Link href="/booking" className="font-semibold text-white hover:text-primary transition-colors underline underline-offset-4">
-                  Book Online
-                </Link>
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div className="container mx-auto px-6 md:px-12 mt-16 pt-8 border-t border-white/20 text-center md:text-left text-xs text-white/70">
-          <p>&copy; {new Date().getFullYear()} Hair Spa 77. All rights reserved.</p>
         </div>
       </footer>
     </div>

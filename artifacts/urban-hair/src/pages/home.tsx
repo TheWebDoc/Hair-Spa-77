@@ -2,6 +2,8 @@ import { Layout } from "@/components/layout/Layout";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { useListServices, getListServicesQueryKey } from "@workspace/api-client-react";
+import { GoogleReviewCard, GoogleReviewsBadge } from "@/components/GoogleReview";
+import { REVIEWS } from "@/data/reviews";
 
 export default function Home() {
   const { data: services } = useListServices({
@@ -186,49 +188,20 @@ export default function Home() {
       {/* Testimonials */}
       <section className="py-24 md:py-32 bg-background">
         <div className="container mx-auto px-6 md:px-12">
-          <div className="text-center max-w-2xl mx-auto mb-16">
+          <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-4 block">
               Kind Words
             </span>
             <h2 className="text-4xl md:text-5xl font-serif text-primary mb-6">Loved by Our Guests</h2>
-            <p className="text-foreground/70 font-light">
+            <p className="text-foreground/70 font-light mb-8">
               A few notes from the people who trust us with their hair.
             </p>
+            <GoogleReviewsBadge rating={5} count={REVIEWS.length} />
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              {
-                quote:
-                  "I came in with damaged, over-processed hair and left feeling brand new. The Nanoplastia treatment completely transformed it — soft, shiny, and so easy to manage.",
-                name: "Sarah M.",
-                detail: "Nanoplastia",
-              },
-              {
-                quote:
-                  "The most relaxing salon experience I've had in Toronto. They actually listen, and they never rush you. My Hair Botox results lasted for months.",
-                name: "Priya K.",
-                detail: "Hair Botox",
-              },
-              {
-                quote:
-                  "Warm, welcoming, and genuinely skilled. You can tell they care about the health of your hair first. I won't go anywhere else now.",
-                name: "Daniela R.",
-                detail: "Keratin Treatment",
-              },
-            ].map((t) => (
-              <figure key={t.name} className="bg-card border border-border p-10 flex flex-col">
-                <div className="text-clay mb-6" aria-hidden="true">
-                  {"★★★★★"}
-                </div>
-                <blockquote className="text-foreground/80 font-light leading-relaxed italic flex-1">
-                  "{t.quote}"
-                </blockquote>
-                <figcaption className="mt-8 pt-6 border-t border-border">
-                  <span className="block font-medium text-foreground">{t.name}</span>
-                  <span className="text-xs uppercase tracking-widest text-secondary">{t.detail}</span>
-                </figcaption>
-              </figure>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+            {REVIEWS.map((review) => (
+              <GoogleReviewCard key={review.name} review={review} />
             ))}
           </div>
         </div>

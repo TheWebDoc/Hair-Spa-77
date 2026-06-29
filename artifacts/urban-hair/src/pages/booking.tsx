@@ -217,7 +217,7 @@ export default function Booking() {
                 </span>
                 <h1 className="text-5xl font-serif text-primary mb-6">Book an Appointment</h1>
                 <p className="text-foreground/70 font-light max-w-xl mx-auto">
-                  Choose your service and preferred time, and we'll confirm the details with you personally. If you'd rather not wait, text your request to <strong className="font-medium text-foreground">647-995-5467</strong>.
+                  Choose your service and preferred time, and we'll confirm the details with you personally. If you'd rather not wait, text your request to <strong className="font-medium text-foreground">(647) 995-5467</strong>.
                 </p>
               </div>
 

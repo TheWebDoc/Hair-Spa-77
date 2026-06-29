@@ -29,6 +29,7 @@ A luxury hair spa website for Hair Spa 77, a salon in Toronto's Cabbagetown, wit
 - DB schema (source of truth): `lib/db/src/schema/{services,bookings,contactMessages}.ts`
 - API routes: `artifacts/api-server/src/routes/{services,bookings,contact}.ts`
 - Frontend pages: `artifacts/urban-hair/src/pages/` (home, about, services, booking, contact, faq)
+- Real Google reviews: data in `artifacts/urban-hair/src/data/reviews.ts`; Google-styled card + summary badge in `artifacts/urban-hair/src/components/GoogleReview.tsx` (auto initial avatar, gold stars, "Verified" badge, multicolor Google "G" SVG). Used on the home testimonials section.
 - Theme/tokens: `artifacts/urban-hair/src/index.css`
 - Generated API hooks: import from `@workspace/api-client-react` (useListServices, useListServiceCategories, useCreateBooking, useCreateContactMessage)
 
@@ -42,7 +43,9 @@ A luxury hair spa website for Hair Spa 77, a salon in Toronto's Cabbagetown, wit
 
 Pages: Home, About (Our Story), Services (Treatments), Booking, Contact, FAQ. Service categories (in order): Signature Treatments (Nanoplastia, Hair Botox, Keratin — featured), Haircuts & Styling, Wash/Blow Dry & Updos, Hair Coloring, Specialty Services, Hair Extensions, Consultation. Palette is jade-led on cream: jade green is BOTH `--secondary` and `--jade` (≈ HSL 158 54% 27%), near-black is `--primary`, and `--clay` (≈ HSL 25 82% 53%, the former orange) is a sparing warm accent only. Jade dominates CTAs/buttons/footer/eyebrows/gradients/shapes and the soft `--accent` section tint; near-black for headings/body and dark feature sections; clay appears only on testimonial stars, the "Signature" badge, and one hero decorative square. Background is cream (`--background` ≈ HSL 38 36% 97%). No photographic images — purely color/shape-driven. Mobile responsive. The Treatments page has a sticky category nav (anchor links → category sections, smooth scroll, active-pill highlight via IntersectionObserver).
 
-Business details: 200A Carlton St, Toronto ON M5A 2L1 (Cabbagetown); Cell 647-995-5467, Work 647-438-8115; hairspa77@gmail.com (only email; no Instagram); Hours Mon closed, Tue/Thu/Fri/Sat 10-6, Wed by appointment, Sun 11-3.
+Business details: 200A Carlton St, Toronto ON M5A 2L1 (Cabbagetown); only ONE phone shown site-wide, formatted (647) 995-5467 (the old 647-438-8115 "Work" number was removed); hairspa77@gmail.com (only email; no Instagram); Hours Mon closed, Tue/Thu/Fri/Sat 10-6, Wed by appointment, Sun 11-3.
+
+Footer is a clean 3-column layout (brand+contact, hours, Visit Us) with an embedded Google Maps iframe showing the pin + a separate "Open in Google Maps" link (iframe is NOT nested in an anchor — invalid HTML). Interactions: global `cursor: pointer` on buttons/links/labels in index.css; clicking the current page's nav tab (or logo) smooth-scrolls to top via `handleNavClick` in Layout.tsx.
 
 ## User preferences
 

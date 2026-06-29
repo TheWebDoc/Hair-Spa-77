@@ -75,8 +75,9 @@ export default function Contact() {
                 <div>
                   <h3 className="text-sm font-medium tracking-widest uppercase text-secondary mb-2">Contact</h3>
                   <div className="text-foreground/80 font-light space-y-1">
-                    <p>Cell: 647-995-5467</p>
-                    <p>Work: 647-438-8115</p>
+                    <p>
+                      <a href="tel:+16479955467" className="hover:text-secondary transition-colors">(647) 995-5467</a>
+                    </p>
                     <p className="pt-2">
                       <a href="mailto:hairspa77@gmail.com" className="hover:text-secondary transition-colors underline underline-offset-4">hairspa77@gmail.com</a>
                     </p>
