@@ -1,6 +1,7 @@
 import { Layout } from "@/components/layout/Layout";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
+import { Star } from "lucide-react";
 import { useListServices, getListServicesQueryKey } from "@workspace/api-client-react";
 import { GoogleReviewCard, GoogleReviewsBadge } from "@/components/GoogleReview";
 import { REVIEWS } from "@/data/reviews";
@@ -46,6 +47,29 @@ export default function Home() {
                 </Button>
               </Link>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Social Proof Band */}
+      <section className="bg-primary text-white py-14 md:py-20">
+        <div className="container mx-auto px-6 md:px-12">
+          <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-12 text-center md:text-left">
+            <div className="flex items-center gap-4">
+              <span className="font-serif text-6xl md:text-7xl leading-none text-white">5.0</span>
+              <div className="flex flex-col items-start gap-2">
+                <div className="flex gap-1 text-clay">
+                  {Array.from({ length: 5 }).map((_, i) => (
+                    <Star key={i} className="w-6 h-6 fill-current" strokeWidth={0} />
+                  ))}
+                </div>
+                <span className="text-xs uppercase tracking-[0.2em] text-white/50">Google Rating</span>
+              </div>
+            </div>
+            <div className="hidden md:block w-px h-16 bg-white/15" />
+            <p className="text-lg md:text-2xl font-serif font-light tracking-wide text-white/85">
+              Rated by <span className="text-clay font-medium not-italic">90+ happy clients</span> in Cabbagetown
+            </p>
           </div>
         </div>
       </section>
