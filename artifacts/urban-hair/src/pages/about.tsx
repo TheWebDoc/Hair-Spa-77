@@ -15,7 +15,7 @@ export default function About() {
             Our Story
           </span>
           <h1 className="text-5xl md:text-7xl font-serif text-white leading-tight mb-8">
-            Craft. Care. Sanctuary.
+            Craft. Care. <span className="italic text-clay">Sanctuary</span>.
           </h1>
           <p className="text-lg text-primary-foreground/80 leading-relaxed">
             Hair Spa 77 is a high-end hair spa for people who treat their hair as something to be nurtured. We believe that true beauty stems from health, and our approach is rooted in organic, restorative care.
@@ -29,7 +29,7 @@ export default function About() {
           <div className="flex flex-col md:flex-row items-center gap-16 md:gap-24">
             <div className="w-full md:w-1/2">
               <h2 className="text-3xl md:text-5xl font-serif text-primary mb-8 leading-tight">
-                An escape from the clinical salon.
+                An <span className="italic text-clay">escape</span> from the clinical salon.
               </h2>
               <div className="space-y-6 text-foreground/70 leading-relaxed font-light text-lg">
                 <p>
@@ -59,21 +59,21 @@ export default function About() {
         <div className="container mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             <div className="p-8 border border-border bg-card">
-              <span className="text-secondary font-serif text-5xl block mb-6 opacity-50">01</span>
+              <span className="text-clay font-serif text-5xl block mb-6 opacity-60">01</span>
               <h3 className="text-xl font-serif text-primary mb-4">Organic Ingredients</h3>
               <p className="text-foreground/70 font-light leading-relaxed">
                 We strictly use premium, organically derived products. No harsh chemicals, no unnecessary additives. Just pure, potent ingredients that genuinely nourish your hair.
               </p>
             </div>
             <div className="p-8 border border-border bg-card">
-              <span className="text-jade font-serif text-5xl block mb-6 opacity-70">02</span>
+              <span className="text-clay font-serif text-5xl block mb-6 opacity-60">02</span>
               <h3 className="text-xl font-serif text-primary mb-4">Restorative Focus</h3>
               <p className="text-foreground/70 font-light leading-relaxed">
                 Our treatments—like Nanoplastia and Hair Botox—are designed to rebuild the hair shaft, not just coat it. We focus on long-term health over quick, damaging fixes.
               </p>
             </div>
             <div className="p-8 border border-border bg-card">
-              <span className="text-secondary font-serif text-5xl block mb-6 opacity-50">03</span>
+              <span className="text-clay font-serif text-5xl block mb-6 opacity-60">03</span>
               <h3 className="text-xl font-serif text-primary mb-4">Sensorial Experience</h3>
               <p className="text-foreground/70 font-light leading-relaxed">
                 From the moment you walk in, every detail is considered. The lighting, the aromas, the pacing—everything is calibrated to make you feel calm and cared for.

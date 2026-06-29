@@ -29,14 +29,14 @@ export default function Home() {
               Toronto's Luxury Hair Retreat
             </span>
             <h1 className="text-5xl md:text-7xl font-serif text-foreground leading-[1.1] mb-8">
-              Treat your hair as something to be nurtured.
+              Treat your hair as something to be <span className="italic text-clay">nurtured</span>.
             </h1>
             <p className="text-lg text-foreground/80 mb-10 max-w-xl leading-relaxed">
               A calm, sensorial retreat where craft and care come first. We specialize in healthy, organic, and restorative hair treatments in the heart of Cabbagetown.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link href="/booking">
-                <Button className="rounded-none bg-secondary hover:bg-primary text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
+                <Button className="rounded-none bg-clay hover:bg-clay/90 text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
                   Book an Appointment
                 </Button>
               </Link>
@@ -79,7 +79,7 @@ export default function Home() {
                 Our Philosophy
               </span>
               <h2 className="text-4xl md:text-5xl font-serif text-foreground mb-8 leading-tight">
-                Never Clinical. Always Restorative.
+                Never Clinical. Always <span className="italic text-clay">Restorative</span>.
               </h2>
               <div className="space-y-6 text-foreground/70 leading-relaxed text-lg font-light">
                 <p>
@@ -90,7 +90,7 @@ export default function Home() {
                 </p>
               </div>
               <div className="mt-10">
-                <Link href="/about" className="inline-flex items-center text-secondary hover:text-primary font-medium uppercase tracking-widest text-sm transition-colors group">
+                <Link href="/about" className="inline-flex items-center text-clay hover:text-clay/80 font-medium uppercase tracking-widest text-sm transition-colors group">
                   Read Our Story 
                   <span className="ml-2 transition-transform group-hover:translate-x-1">→</span>
                 </Link>
@@ -107,7 +107,7 @@ export default function Home() {
             <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-4 block">
               Your Visit
             </span>
-            <h2 className="text-4xl md:text-5xl font-serif text-primary mb-6">What to Expect</h2>
+            <h2 className="text-4xl md:text-5xl font-serif text-primary mb-6">What to <span className="italic text-clay">Expect</span></h2>
             <p className="text-foreground/70 font-light">
               From the moment you arrive, every detail is designed to help you slow down, breathe, and feel cared for.
             </p>
@@ -132,7 +132,7 @@ export default function Home() {
               },
             ].map((item) => (
               <div key={item.step} className="relative bg-card border border-border p-10 overflow-hidden">
-                <div className="absolute -top-6 -right-2 font-serif text-8xl text-jade/10 select-none">{item.step}</div>
+                <div className="absolute -top-6 -right-2 font-serif text-8xl text-clay/15 select-none">{item.step}</div>
                 <div className="relative z-10">
                   <span className="text-xs uppercase tracking-widest text-secondary font-medium">Step {item.step}</span>
                   <h3 className="text-2xl font-serif text-primary mt-3 mb-4">{item.title}</h3>
@@ -200,7 +200,7 @@ export default function Home() {
             <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-4 block">
               Kind Words
             </span>
-            <h2 className="text-4xl md:text-5xl font-serif text-primary mb-6">Loved by Our Guests</h2>
+            <h2 className="text-4xl md:text-5xl font-serif text-primary mb-6"><span className="italic text-clay">Loved</span> by Our Guests</h2>
             <p className="text-foreground/70 font-light mb-8">
               A few notes from the people who trust us with their hair.
             </p>
@@ -219,12 +219,12 @@ export default function Home() {
       <section className="py-24 bg-primary text-primary-foreground relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
         <div className="container mx-auto px-6 md:px-12 text-center relative z-10">
-          <h2 className="text-4xl md:text-6xl font-serif mb-8 text-white">Ready for a transformation?</h2>
+          <h2 className="text-4xl md:text-6xl font-serif mb-8 text-white">Ready for a <span className="italic text-clay">transformation</span>?</h2>
           <p className="text-primary-foreground/80 max-w-xl mx-auto mb-10 text-lg">
             Experience the ultimate in hair care and relaxation. Appointments are highly recommended to ensure we can provide the dedicated attention your hair deserves.
           </p>
           <Link href="/booking">
-            <Button className="rounded-none bg-white hover:bg-secondary text-primary hover:text-white tracking-widest uppercase text-sm px-10 py-6 h-auto transition-all duration-300">
+            <Button className="rounded-none bg-clay hover:bg-clay/90 text-white tracking-widest uppercase text-sm px-10 py-6 h-auto transition-all duration-300">
               Book Your Retreat
             </Button>
           </Link>

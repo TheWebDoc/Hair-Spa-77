@@ -47,7 +47,7 @@ export default function FAQ() {
             <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-6 block">
               Knowledge
             </span>
-            <h1 className="text-5xl font-serif text-primary mb-6">Frequently Asked Questions</h1>
+            <h1 className="text-5xl font-serif text-primary mb-6">Frequently <span className="italic text-clay">Asked</span> Questions</h1>
             <p className="text-foreground/70 font-light text-lg">
               Everything you need to know about our treatments, booking, and philosophy.
             </p>
@@ -79,7 +79,7 @@ export default function FAQ() {
                 </Button>
               </Link>
               <Link href="/booking">
-                <Button className="rounded-none bg-secondary hover:bg-primary text-white uppercase tracking-widest text-xs px-8 py-5 h-auto">
+                <Button className="rounded-none bg-clay hover:bg-clay/90 text-white uppercase tracking-widest text-xs px-8 py-5 h-auto">
                   Book Consultation
                 </Button>
               </Link>

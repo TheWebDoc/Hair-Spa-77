@@ -66,7 +66,7 @@ export function Layout({ children }: { children: ReactNode }) {
               </Link>
             ))}
             <Link href="/booking" className="ml-4">
-              <Button className="rounded-none bg-secondary hover:bg-primary text-white tracking-widest uppercase text-xs px-6 py-5">
+              <Button className="rounded-none bg-clay hover:bg-clay/90 text-white tracking-widest uppercase text-xs px-6 py-5">
                 Book Appointment
               </Button>
             </Link>
@@ -104,7 +104,7 @@ export function Layout({ children }: { children: ReactNode }) {
           ))}
           <div className="pt-8">
             <Link href="/booking" className="block w-full">
-              <Button className="w-full rounded-none bg-secondary hover:bg-primary text-white tracking-widest uppercase text-sm py-6">
+              <Button className="w-full rounded-none bg-clay hover:bg-clay/90 text-white tracking-widest uppercase text-sm py-6">
                 Book Appointment
               </Button>
             </Link>
@@ -118,7 +118,7 @@ export function Layout({ children }: { children: ReactNode }) {
       {location !== "/booking" && !mobileMenuOpen && (
         <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 p-3 bg-background/95 backdrop-blur-md border-t border-border/60">
           <Link href="/booking" className="block w-full">
-            <Button className="w-full rounded-none bg-secondary hover:bg-primary text-white tracking-widest uppercase text-sm py-6">
+            <Button className="w-full rounded-none bg-clay hover:bg-clay/90 text-white tracking-widest uppercase text-sm py-6">
               Book Appointment
             </Button>
           </Link>

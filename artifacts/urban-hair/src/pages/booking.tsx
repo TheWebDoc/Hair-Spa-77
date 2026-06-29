@@ -204,7 +204,7 @@ export default function Booking() {
               </div>
 
               <Link href="/">
-                <Button className="rounded-none bg-secondary hover:bg-primary text-white uppercase tracking-widest text-sm px-8 py-6 h-auto">
+                <Button className="rounded-none bg-clay hover:bg-clay/90 text-white uppercase tracking-widest text-sm px-8 py-6 h-auto">
                   Return to Home
                 </Button>
               </Link>
@@ -215,7 +215,7 @@ export default function Booking() {
                 <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-6 block">
                   Reserve Your Time
                 </span>
-                <h1 className="text-5xl font-serif text-primary mb-6">Book an Appointment</h1>
+                <h1 className="text-5xl font-serif text-primary mb-6">Book an <span className="italic text-clay">Appointment</span></h1>
                 <p className="text-foreground/70 font-light max-w-xl mx-auto">
                   Choose your service and preferred time, and we'll confirm the details with you personally. If you'd rather not wait, text your request to <strong className="font-medium text-foreground">(647) 995-5467</strong>.
                 </p>
@@ -344,7 +344,7 @@ export default function Booking() {
                     <Button
                       type="submit"
                       disabled={isPending}
-                      className="w-full md:w-auto rounded-none bg-secondary hover:bg-primary text-white uppercase tracking-widest text-sm px-12 py-6 h-auto disabled:opacity-50"
+                      className="w-full md:w-auto rounded-none bg-clay hover:bg-clay/90 text-white uppercase tracking-widest text-sm px-12 py-6 h-auto disabled:opacity-50"
                     >
                       {isPending ? "Submitting..." : "Request Appointment"}
                     </Button>

@@ -66,7 +66,7 @@ export default function Services() {
             The Menu
           </span>
           <h1 className="text-5xl md:text-7xl font-serif text-primary leading-tight mb-8">
-            Restorative Treatments
+            <span className="italic text-clay">Restorative</span> Treatments
           </h1>
           <p className="text-lg text-foreground/70 font-light leading-relaxed">
             Our specialized services are tailored to restore, strengthen, and beautify. We prioritize the structural integrity of your hair above all else.
@@ -161,7 +161,7 @@ export default function Services() {
                               </span>
                             )}
                             <Link href={`/booking?service=${encodeURIComponent(service.name)}`} className="mt-4 w-full md:w-auto">
-                              <Button className="w-full rounded-none bg-secondary text-white hover:bg-primary uppercase tracking-widest text-xs h-auto py-2">
+                              <Button className="w-full rounded-none bg-clay text-white hover:bg-clay/90 uppercase tracking-widest text-xs h-auto py-2">
                                 Book
                               </Button>
                             </Link>
@@ -181,7 +181,7 @@ export default function Services() {
               Book a consultation or reach out to us directly. We'll assess your hair's health and recommend the perfect treatment plan.
             </p>
             <Link href="/contact">
-              <Button className="rounded-none bg-white hover:bg-secondary text-primary hover:text-white uppercase tracking-widest text-sm px-8 py-6 h-auto transition-colors">
+              <Button className="rounded-none bg-clay hover:bg-clay/90 text-white uppercase tracking-widest text-sm px-8 py-6 h-auto transition-colors">
                 Contact Us
               </Button>
             </Link>
