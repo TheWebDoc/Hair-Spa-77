@@ -170,7 +170,7 @@ export default function Booking() {
               </div>
               <h1 className="text-4xl font-serif text-primary mb-4">Request Received</h1>
               <p className="text-lg text-foreground/70 font-light mb-8 max-w-lg mx-auto">
-                Thank you for choosing Hair Spa 77. We'll personally reach out within 24 hours to confirm your appointment time.
+                Thank you for choosing Hair Spa Salon Toronto. We'll personally reach out within 24 hours to confirm your appointment time.
               </p>
 
               {submitted && (
@@ -330,6 +330,10 @@ export default function Booking() {
                       </select>
                     </div>
                   </div>
+
+                  <p className="text-sm text-foreground/70 font-light bg-accent/40 border-l-2 border-jade px-4 py-3">
+                    If you don't find a time and day that works for you, just reach out via text at <strong className="font-medium text-foreground">(647) 995-5467</strong>.
+                  </p>
 
                   <div className="space-y-2">
                     <label className="text-sm font-medium tracking-wider uppercase text-foreground/80">Additional Notes</label>

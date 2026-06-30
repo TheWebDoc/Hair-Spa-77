@@ -33,7 +33,7 @@ export default function Home() {
               Treat your hair as something to be <span className="italic text-clay">nurtured</span>.
             </h1>
             <p className="text-lg text-foreground/80 mb-10 max-w-xl leading-relaxed">
-              A calm, sensorial retreat where craft and care come first. We specialize in healthy, organic, and restorative hair treatments in the heart of Cabbagetown.
+              A calm, sensorial retreat where craft and care come first. We specialize in healthy, restorative hair treatments in the heart of Cabbagetown.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link href="/booking">
@@ -92,7 +92,7 @@ export default function Home() {
                     ))}
                   </div>
                   <div className="mt-8 mx-auto w-12 h-px bg-secondary/60" />
-                  <p className="mt-6 text-white/70 text-sm font-light tracking-wide">Restorative treatments, made with organic care</p>
+                  <p className="mt-6 text-white/70 text-sm font-light tracking-wide">Restorative treatments, made with care</p>
                 </div>
               </div>
               <div className="absolute -bottom-8 -left-8 w-2/3 aspect-square bg-jade z-0"></div>
@@ -107,10 +107,10 @@ export default function Home() {
               </h2>
               <div className="space-y-6 text-foreground/70 leading-relaxed text-lg font-light">
                 <p>
-                  Hair Spa 77 was born from a simple belief: hair care should be an act of self-care. We've moved away from the clinical, rushed salon experience to create a Moroccan-inspired sanctuary.
+                  Hair Spa Salon Toronto was born from a simple belief: hair care should be an act of self-care. We've moved away from the clinical, rushed salon experience to create a Moroccan-inspired sanctuary.
                 </p>
                 <p>
-                  Our signature treatments—Nanoplastia, Hair Botox, and Keratin—are performed using premium organic ingredients that restore your hair from the inside out, leaving it visibly healthier, stronger, and effortlessly beautiful.
+                  Our signature treatments—Nanoplastia, Hair Botox, and Keratin—are performed using premium professional products that restore your hair from the inside out, leaving it visibly healthier, stronger, and effortlessly beautiful.
                 </p>
               </div>
               <div className="mt-10">
@@ -147,7 +147,7 @@ export default function Home() {
               {
                 step: "02",
                 title: "A Tailored Consultation",
-                body: "Your stylist hand-selects organic products and a treatment plan made for your hair — never rushed, never one-size-fits-all.",
+                body: "Your stylist hand-selects the right products and a treatment plan made for your hair — never rushed, never one-size-fits-all.",
               },
               {
                 step: "03",

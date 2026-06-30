@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 const faqs = [
   {
     question: "What is Nanoplastia?",
-    answer: "Nanoplastia is an innovative, organic hair treatment that restores and straightens hair simultaneously. Unlike traditional keratin treatments that coat the hair, Nanoplastia works at a cellular level (using nanotechnology) to heal the hair from the inside out, providing deep hydration, incredible shine, and long-lasting smoothness without harsh chemicals like formaldehyde."
+    answer: "Nanoplastia is an innovative hair treatment that restores and straightens hair simultaneously. Unlike traditional keratin treatments that coat the hair, Nanoplastia works at a cellular level (using nanotechnology) to heal the hair from the inside out, providing deep hydration, incredible shine, and long-lasting smoothness without harsh chemicals like formaldehyde."
   },
   {
     question: "How long do your treatments last?",

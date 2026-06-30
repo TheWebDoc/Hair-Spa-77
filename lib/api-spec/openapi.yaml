@@ -222,35 +222,46 @@ components:
       type: object
       required:
         - id
-        - name
+        - firstName
+        - lastName
         - email
-        - message
+        - phone
         - createdAt
       properties:
         id:
           type: integer
-        name:
+        firstName:
+          type: string
+        lastName:
           type: string
         email:
           type: string
-        message:
+        phone:
+          type: string
+        notes:
           type: string
         createdAt:
           type: string
     ContactInput:
       type: object
       required:
-        - name
+        - firstName
+        - lastName
         - email
-        - message
+        - phone
       properties:
-        name:
+        firstName:
+          type: string
+          minLength: 1
+        lastName:
           type: string
           minLength: 1
         email:
           type: string
           format: email
           minLength: 3
-        message:
+        phone:
           type: string
-          minLength: 10
+          minLength: 5
+        notes:
+          type: string

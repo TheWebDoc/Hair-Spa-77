@@ -7,9 +7,11 @@ import { useCreateContactMessage } from "@workspace/api-client-react";
 import { Button } from "@/components/ui/button";
 
 const contactSchema = z.object({
-  name: z.string().min(1, "Name is required"),
+  firstName: z.string().min(1, "First name is required"),
+  lastName: z.string().min(1, "Last name is required"),
   email: z.string().email("Invalid email address"),
-  message: z.string().min(10, "Please enter a detailed message"),
+  phone: z.string().min(5, "Phone number is required"),
+  notes: z.string().optional(),
 });
 
 type ContactFormValues = z.infer<typeof contactSchema>;
@@ -26,14 +28,16 @@ export default function Contact() {
   } = useForm<ContactFormValues>({
     resolver: zodResolver(contactSchema),
     defaultValues: {
-      name: "",
+      firstName: "",
+      lastName: "",
       email: "",
-      message: ""
+      phone: "",
+      notes: ""
     }
   });
 
   const onSubmit = (data: ContactFormValues) => {
-    submitMessage({ data }, {
+    submitMessage({ data: { ...data, notes: data.notes || undefined } }, {
       onSuccess: () => {
         setIsSuccess(true);
         reset();
@@ -52,7 +56,7 @@ export default function Contact() {
             </span>
             <h1 className="text-5xl font-serif text-primary mb-6">Visit Our <span className="italic text-clay">Sanctuary</span></h1>
             <p className="text-foreground/70 font-light max-w-2xl mx-auto">
-              We look forward to welcoming you to Hair Spa 77. Whether you have questions about our treatments or need assistance booking, our team is here to help.
+              We look forward to welcoming you to Hair Spa Salon Toronto. Whether you have questions about our services or need assistance booking, our team is here to help.
             </p>
           </div>
 
@@ -110,35 +114,60 @@ export default function Contact() {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit(onSubmit)} className="space-y-8">
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium tracking-wider uppercase text-foreground/80">Full Name *</label>
-                    <input 
-                      {...register("name")} 
-                      className="w-full bg-transparent border-b border-border/60 focus:border-secondary transition-colors outline-none py-3 font-light placeholder:text-muted-foreground"
-                      placeholder="Jane Doe"
-                    />
-                    {errors.name && <span className="text-xs text-destructive">{errors.name.message}</span>}
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div className="space-y-2">
+                      <label className="text-sm font-medium tracking-wider uppercase text-foreground/80">First Name *</label>
+                      <input 
+                        {...register("firstName")} 
+                        className="w-full bg-transparent border-b border-border/60 focus:border-secondary transition-colors outline-none py-3 font-light placeholder:text-muted-foreground"
+                        placeholder="Jane"
+                      />
+                      {errors.firstName && <span className="text-xs text-destructive">{errors.firstName.message}</span>}
+                    </div>
+
+                    <div className="space-y-2">
+                      <label className="text-sm font-medium tracking-wider uppercase text-foreground/80">Last Name *</label>
+                      <input 
+                        {...register("lastName")} 
+                        className="w-full bg-transparent border-b border-border/60 focus:border-secondary transition-colors outline-none py-3 font-light placeholder:text-muted-foreground"
+                        placeholder="Doe"
+                      />
+                      {errors.lastName && <span className="text-xs text-destructive">{errors.lastName.message}</span>}
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div className="space-y-2">
+                      <label className="text-sm font-medium tracking-wider uppercase text-foreground/80">Email Address *</label>
+                      <input 
+                        type="email"
+                        {...register("email")} 
+                        className="w-full bg-transparent border-b border-border/60 focus:border-secondary transition-colors outline-none py-3 font-light placeholder:text-muted-foreground"
+                        placeholder="jane@example.com"
+                      />
+                      {errors.email && <span className="text-xs text-destructive">{errors.email.message}</span>}
+                    </div>
+
+                    <div className="space-y-2">
+                      <label className="text-sm font-medium tracking-wider uppercase text-foreground/80">Phone Number *</label>
+                      <input 
+                        type="tel"
+                        {...register("phone")} 
+                        className="w-full bg-transparent border-b border-border/60 focus:border-secondary transition-colors outline-none py-3 font-light placeholder:text-muted-foreground"
+                        placeholder="647-555-0198"
+                      />
+                      {errors.phone && <span className="text-xs text-destructive">{errors.phone.message}</span>}
+                    </div>
                   </div>
 
                   <div className="space-y-2">
-                    <label className="text-sm font-medium tracking-wider uppercase text-foreground/80">Email Address *</label>
-                    <input 
-                      type="email"
-                      {...register("email")} 
-                      className="w-full bg-transparent border-b border-border/60 focus:border-secondary transition-colors outline-none py-3 font-light placeholder:text-muted-foreground"
-                      placeholder="jane@example.com"
-                    />
-                    {errors.email && <span className="text-xs text-destructive">{errors.email.message}</span>}
-                  </div>
-
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium tracking-wider uppercase text-foreground/80">Your Message *</label>
+                    <label className="text-sm font-medium tracking-wider uppercase text-foreground/80">Other Notes</label>
                     <textarea 
-                      {...register("message")} 
+                      {...register("notes")} 
                       className="w-full bg-transparent border-b border-border/60 focus:border-secondary transition-colors outline-none py-3 font-light placeholder:text-muted-foreground resize-none h-32"
                       placeholder="How can we help you today?"
                     ></textarea>
-                    {errors.message && <span className="text-xs text-destructive">{errors.message.message}</span>}
+                    {errors.notes && <span className="text-xs text-destructive">{errors.notes.message}</span>}
                   </div>
 
                   <Button 
@@ -158,7 +187,7 @@ export default function Contact() {
           <div className="mt-16 md:mt-24">
             <div className="border border-border overflow-hidden shadow-sm">
               <iframe
-                title="Map to Hair Spa 77 at 200A Carlton St, Toronto"
+                title="Map to Hair Spa Salon Toronto at 200A Carlton St, Toronto"
                 src="https://www.google.com/maps?q=200A%20Carlton%20St%2C%20Toronto%2C%20ON%20M5A%202L1&output=embed"
                 width="100%"
                 height="420"

@@ -86,23 +86,28 @@ export const CreateBookingResponse = zod.object({
  * @summary Send a contact message
  */
 
+
 export const createContactMessageBodyEmailMin = 3;
 
-export const createContactMessageBodyMessageMin = 10;
+export const createContactMessageBodyPhoneMin = 5;
 
 
 
 export const CreateContactMessageBody = zod.object({
-  "name": zod.string().min(1),
+  "firstName": zod.string().min(1),
+  "lastName": zod.string().min(1),
   "email": zod.string().email().min(createContactMessageBodyEmailMin),
-  "message": zod.string().min(createContactMessageBodyMessageMin)
+  "phone": zod.string().min(createContactMessageBodyPhoneMin),
+  "notes": zod.string().optional()
 })
 
 export const CreateContactMessageResponse = zod.object({
   "id": zod.number(),
-  "name": zod.string(),
+  "firstName": zod.string(),
+  "lastName": zod.string(),
   "email": zod.string(),
-  "message": zod.string(),
+  "phone": zod.string(),
+  "notes": zod.string().optional(),
   "createdAt": zod.string()
 })
 

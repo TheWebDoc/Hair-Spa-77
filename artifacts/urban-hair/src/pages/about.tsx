@@ -18,7 +18,7 @@ export default function About() {
             Craft. Care. <span className="italic text-clay">Sanctuary</span>.
           </h1>
           <p className="text-lg text-primary-foreground/80 leading-relaxed">
-            Hair Spa 77 is a high-end hair spa for people who treat their hair as something to be nurtured. We believe that true beauty stems from health, and our approach is rooted in organic, restorative care.
+            Hair Spa Salon Toronto is a high-end hair spa for people who treat their hair as something to be nurtured. We believe that true beauty stems from health, and our approach is rooted in restorative, results-driven care.
           </p>
         </div>
       </section>
@@ -33,7 +33,7 @@ export default function About() {
               </h2>
               <div className="space-y-6 text-foreground/70 leading-relaxed font-light text-lg">
                 <p>
-                  Located in the heart of Toronto's historic Cabbagetown, Hair Spa 77 was designed to be a sensorial retreat. We drew inspiration from Moroccan spa culture—where warmth, intention, and natural ingredients take center stage.
+                  Located in the heart of Toronto's historic Cabbagetown, Hair Spa Salon Toronto was designed to be a sensorial retreat. We drew inspiration from Moroccan spa culture—where warmth, intention, and craft take center stage.
                 </p>
                 <p>
                   We noticed that traditional salons often felt rushed, loud, and clinical. We wanted to create the exact opposite: a calm, grounded environment where you can truly exhale while we restore your hair to its healthiest state.
@@ -60,9 +60,9 @@ export default function About() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             <div className="p-8 border border-border bg-card">
               <span className="text-clay font-serif text-5xl block mb-6 opacity-60">01</span>
-              <h3 className="text-xl font-serif text-primary mb-4">Organic Ingredients</h3>
+              <h3 className="text-xl font-serif text-primary mb-4">Premium Products</h3>
               <p className="text-foreground/70 font-light leading-relaxed">
-                We strictly use premium, organically derived products. No harsh chemicals, no unnecessary additives. Just pure, potent ingredients that genuinely nourish your hair.
+                We use premium professional products, carefully chosen to deliver the results your hair needs without compromising its health.
               </p>
             </div>
             <div className="p-8 border border-border bg-card">

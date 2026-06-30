@@ -23,6 +23,7 @@ router.post("/contact", async (req, res): Promise<void> => {
   res.status(201).json(
     CreateContactMessageResponse.parse({
       ...message,
+      notes: message.notes ?? undefined,
       createdAt: message.createdAt.toISOString(),
     }),
   );

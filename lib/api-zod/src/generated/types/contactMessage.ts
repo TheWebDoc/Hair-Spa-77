@@ -8,8 +8,10 @@
 
 export interface ContactMessage {
   id: number;
-  name: string;
+  firstName: string;
+  lastName: string;
   email: string;
-  message: string;
+  phone: string;
+  notes?: string;
   createdAt: string;
 }

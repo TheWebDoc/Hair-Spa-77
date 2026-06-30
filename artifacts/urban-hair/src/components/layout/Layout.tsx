@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/about", label: "Our Story" },
-  { href: "/services", label: "Treatments" },
+  { href: "/services", label: "Services" },
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
 ];
@@ -47,7 +47,7 @@ export function Layout({ children }: { children: ReactNode }) {
         <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
           <Link href="/" onClick={() => handleNavClick("/")} className="flex items-center gap-2 group outline-none">
             <span className="font-serif text-2xl tracking-wide font-medium text-primary group-hover:text-secondary transition-colors duration-300">
-              HAIR SPA 77
+              HAIR SPA SALON TORONTO
             </span>
           </Link>
 
@@ -131,7 +131,7 @@ export function Layout({ children }: { children: ReactNode }) {
             {/* Brand + contact */}
             <div className="lg:col-span-4">
               <span className="font-serif text-2xl tracking-wide font-medium mb-5 block text-white">
-                HAIR SPA 77
+                HAIR SPA SALON TORONTO
               </span>
               <p className="text-white/75 text-sm leading-relaxed mb-6 max-w-xs">
                 A calm, sensorial retreat in Toronto's Cabbagetown where craft and care come first.
@@ -175,7 +175,7 @@ export function Layout({ children }: { children: ReactNode }) {
               </address>
               <div className="rounded-lg overflow-hidden border border-white/20">
                 <iframe
-                  title="Map showing Hair Spa 77 at 200A Carlton St, Toronto"
+                  title="Map showing Hair Spa Salon Toronto at 200A Carlton St, Toronto"
                   src="https://www.google.com/maps?q=200A%20Carlton%20St%2C%20Toronto%2C%20ON%20M5A%202L1&output=embed"
                   width="100%"
                   height="200"
@@ -196,7 +196,7 @@ export function Layout({ children }: { children: ReactNode }) {
           </div>
 
           <div className="mt-16 pt-8 border-t border-white/20 text-center md:text-left text-xs text-white/60">
-            <p>&copy; {new Date().getFullYear()} Hair Spa 77. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} Hair Spa Salon Toronto. All rights reserved.</p>
           </div>
         </div>
       </footer>

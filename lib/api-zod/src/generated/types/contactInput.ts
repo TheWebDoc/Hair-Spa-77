@@ -8,9 +8,12 @@
 
 export interface ContactInput {
   /** @minLength 1 */
-  name: string;
+  firstName: string;
+  /** @minLength 1 */
+  lastName: string;
   /** @minLength 3 */
   email: string;
-  /** @minLength 10 */
-  message: string;
+  /** @minLength 5 */
+  phone: string;
+  notes?: string;
 }
