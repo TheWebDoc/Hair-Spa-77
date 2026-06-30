@@ -79,7 +79,7 @@ export default function FAQ() {
                 </Button>
               </Link>
               <Link href="/booking">
-                <Button className="rounded-none bg-clay hover:bg-clay/90 text-white uppercase tracking-widest text-xs px-8 py-5 h-auto">
+                <Button className="rounded-none bg-secondary hover:bg-secondary/90 text-white uppercase tracking-widest text-xs px-8 py-5 h-auto">
                   Book Consultation
                 </Button>
               </Link>

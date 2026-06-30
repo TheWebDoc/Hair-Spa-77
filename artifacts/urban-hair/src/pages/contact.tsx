@@ -173,7 +173,7 @@ export default function Contact() {
                   <Button 
                     type="submit" 
                     disabled={isPending}
-                    className="rounded-none bg-clay hover:bg-clay/90 text-white uppercase tracking-widest text-sm px-10 py-6 h-auto disabled:opacity-50"
+                    className="rounded-none bg-secondary hover:bg-secondary/90 text-white uppercase tracking-widest text-sm px-10 py-6 h-auto disabled:opacity-50"
                   >
                     {isPending ? "Sending..." : "Send Message"}
                   </Button>

@@ -37,7 +37,7 @@ export default function Home() {
             </p>
             <div className="flex flex-wrap gap-4">
               <Link href="/booking">
-                <Button className="rounded-none bg-clay hover:bg-clay/90 text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
+                <Button className="rounded-none bg-secondary hover:bg-secondary/90 text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
                   Book an Appointment
                 </Button>
               </Link>
@@ -248,7 +248,7 @@ export default function Home() {
             Experience the ultimate in hair care and relaxation. Appointments are highly recommended to ensure we can provide the dedicated attention your hair deserves.
           </p>
           <Link href="/booking">
-            <Button className="rounded-none bg-clay hover:bg-clay/90 text-white tracking-widest uppercase text-sm px-10 py-6 h-auto transition-all duration-300">
+            <Button className="rounded-none bg-secondary hover:bg-secondary/90 text-white tracking-widest uppercase text-sm px-10 py-6 h-auto transition-all duration-300">
               Book Your Retreat
             </Button>
           </Link>
