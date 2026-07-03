@@ -54,7 +54,7 @@ export default function About() {
               <div className="aspect-[3/4] relative z-10 overflow-hidden shadow-2xl bg-jade flex items-center justify-center p-12">
                 <div className="absolute inset-0 opacity-15 bg-[radial-gradient(circle_at_70%_20%,_var(--tw-gradient-stops))] from-secondary via-transparent to-transparent"></div>
                 <blockquote className="relative z-10 text-center">
-                  <p className="font-serif text-3xl md:text-4xl text-white leading-snug">"A calm, grounded place to truly exhale."</p>
+                  <p className="font-serif text-3xl md:text-4xl text-white leading-snug">"A calm, grounded place to truly be your authentic self."</p>
                   <footer className="mt-8 text-white/80 uppercase tracking-widest text-xs">Cabbagetown, Toronto</footer>
                 </blockquote>
               </div>
