@@ -33,7 +33,7 @@ export default function About() {
               </h2>
               <div className="space-y-6 text-foreground/70 leading-relaxed font-light text-lg">
                 <p>
-                  Located in the heart of Toronto's historic Cabbagetown, Hair Spa Salon Toronto was designed to be a calm, grounded place to be your authentic self. We drew inspiration from Moroccan spa culture—where warmth, intention, and craft take center stage.
+                  Located in the heart of Toronto's historic Cabbagetown, Hair Spa Salon Toronto was designed to be a calm, grounded place to be your authentic self—where warmth, intention, and craft take center stage.
                 </p>
                 <p>
                   We noticed that mainstream salons often felt rushed, loud, and impersonal. We wanted to create the exact opposite: a calm, grounded environment where you can truly exhale and be your authentic self while we restore your hair to its healthiest state.

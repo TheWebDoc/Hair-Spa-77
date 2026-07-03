@@ -135,7 +135,7 @@ export default function Home() {
               </h2>
               <div className="space-y-6 text-foreground/70 leading-relaxed text-lg font-light">
                 <p>
-                  Hair Spa Salon Toronto was born from a simple belief: hair care should be an act of self-care. We've moved away from the rushed, mainstream salon experience to create a Moroccan-inspired salon that's personal, unhurried, and welcoming to everyone.
+                  Hair Spa Salon Toronto was born from a simple belief: hair care should be an act of self-care. We've moved away from the rushed, mainstream salon experience to create a salon that's personal, unhurried, and welcoming to everyone.
                 </p>
                 <p>
                   Our signature treatments—Nanoplastia, Hair Botox, and Keratin—are performed using premium professional products that restore your hair from the inside out, leaving it visibly healthier, stronger, and effortlessly beautiful.

@@ -136,6 +136,15 @@ const services: InsertService[] = [
     featured: false,
     sortOrder: 27,
   },
+  {
+    name: "Hair Relaxer",
+    category: "Haircuts & Styling",
+    description: "Smooth and soften your natural texture with a professional relaxer treatment.",
+    duration: "1 hr 30 min",
+    priceFrom: "$85+",
+    featured: false,
+    sortOrder: 28,
+  },
 
   // Wash, Blow Dry & Updos
   {

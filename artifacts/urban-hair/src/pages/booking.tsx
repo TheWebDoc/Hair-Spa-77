@@ -24,7 +24,13 @@ export default function Booking() {
             <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-jade"></span> Free consultation</span>
           </div>
 
-          <div className="bg-card border border-border shadow-sm overflow-hidden">
+          <div className="bg-card border border-border shadow-sm overflow-hidden relative">
+            <span
+              aria-hidden="true"
+              className="hidden md:block absolute top-[102px] left-[65px] text-[13px] text-[#5f6368] pointer-events-none"
+            >
+              Hair Spa Salon
+            </span>
             <iframe
               title="Book an appointment at Hair Spa Salon Toronto"
               src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0bT10ewg6AFAsb8yV3WdNc-0T-5aX0WF3s_iAzBdTTB_pZw6wJLsf1GvLqqARyfTbbRDfE9nvw?gv=true"
