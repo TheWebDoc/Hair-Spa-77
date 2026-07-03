@@ -127,6 +127,15 @@ const services: InsertService[] = [
     featured: false,
     sortOrder: 26,
   },
+  {
+    name: "Perm Curl",
+    category: "Haircuts & Styling",
+    description: "Add lasting curl and body with a professional perm.",
+    duration: "2 hr",
+    priceFrom: "$120",
+    featured: false,
+    sortOrder: 27,
+  },
 
   // Wash, Blow Dry & Updos
   {
@@ -229,17 +238,6 @@ const services: InsertService[] = [
     priceFrom: "$175",
     featured: false,
     sortOrder: 47,
-  },
-
-  // Specialty Services
-  {
-    name: "Perm Curl",
-    category: "Specialty Services",
-    description: "Add lasting curl and body with a professional perm.",
-    duration: "2 hr",
-    priceFrom: "$120",
-    featured: false,
-    sortOrder: 50,
   },
 
   // Hair Extensions
