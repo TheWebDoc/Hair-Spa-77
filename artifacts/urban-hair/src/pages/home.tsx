@@ -109,10 +109,10 @@ export default function Home() {
                     {[
                       "Nanoplastia",
                       "Hair Botox",
-                      "Keratin",
+                      "Keratin Treatment",
                       "Japanese Hair Straightening",
                       "Protein & Collagen Treatment",
-                      "Deep Conditioning & Hair Treatment",
+                      "Deep Scalp & Hair Conditioning",
                     ].map((name) => (
                       <p key={name} className="font-serif text-xl md:text-2xl text-white leading-tight">
                         {name}
