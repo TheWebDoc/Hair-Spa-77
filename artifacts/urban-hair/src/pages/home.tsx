@@ -96,7 +96,7 @@ export default function Home() {
       </section>
 
       {/* Philosophy Section */}
-      <section className="py-24 md:py-32 bg-background relative overflow-hidden">
+      <section id="philosophy" className="py-24 md:py-32 bg-background relative overflow-hidden">
         <div className="container mx-auto px-6 md:px-12">
           <div className="flex flex-col md:flex-row items-center gap-16 md:gap-24">
             <div className="w-full md:w-1/2 relative">
@@ -105,15 +105,22 @@ export default function Home() {
                 <div className="absolute inset-0 opacity-15 bg-[radial-gradient(circle_at_80%_90%,_var(--tw-gradient-stops))] from-jade via-transparent to-transparent"></div>
                 <div className="relative z-10 text-center w-full">
                   <span className="text-secondary uppercase tracking-[0.2em] text-xs">Our Signature Rituals</span>
-                  <div className="mt-8 space-y-5">
-                    {["Nanoplastia", "Hair Botox", "Keratin"].map((name) => (
-                      <p key={name} className="font-serif text-3xl md:text-4xl text-white leading-tight">
+                  <div className="mt-7 space-y-3.5">
+                    {[
+                      "Nanoplastia",
+                      "Hair Botox",
+                      "Keratin",
+                      "Japanese Hair Straightening",
+                      "Protein & Collagen Treatment",
+                      "Deep Conditioning & Hair Treatment",
+                    ].map((name) => (
+                      <p key={name} className="font-serif text-xl md:text-2xl text-white leading-tight">
                         {name}
                       </p>
                     ))}
                   </div>
-                  <div className="mt-8 mx-auto w-12 h-px bg-secondary/60" />
-                  <p className="mt-6 text-white/70 text-sm font-light tracking-wide">Restorative treatments, made with care</p>
+                  <div className="mt-7 mx-auto w-12 h-px bg-secondary/60" />
+                  <p className="mt-5 text-white/70 text-sm font-light tracking-wide">Restorative treatments, made with care</p>
                 </div>
               </div>
               <div className="absolute -bottom-8 -left-8 w-2/3 aspect-square bg-jade z-0"></div>
