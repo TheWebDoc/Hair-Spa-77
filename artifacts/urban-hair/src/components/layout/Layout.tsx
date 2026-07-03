@@ -133,9 +133,16 @@ export function Layout({ children }: { children: ReactNode }) {
               <span className="font-serif text-2xl tracking-wide font-medium mb-5 block text-white">
                 HAIR SPA SALON TORONTO
               </span>
-              <p className="text-white/75 text-sm leading-relaxed mb-6 max-w-xs">
-                A calm, sensorial retreat in Toronto's Cabbagetown where craft and care come first.
+              <p className="text-white/75 text-sm leading-relaxed mb-4 max-w-xs">
+                A calm, grounded salon in Toronto's Cabbagetown where craft and care come first.
               </p>
+              <div className="flex items-center gap-3 mb-6">
+                <span
+                  aria-hidden="true"
+                  className="h-1.5 w-16 rounded-full bg-[linear-gradient(90deg,#e40303,#ff8c00,#ffed00,#008026,#24408e,#732982)]"
+                ></span>
+                <span className="text-[11px] uppercase tracking-widest text-white/70">Everyone Welcome</span>
+              </div>
               <ul className="text-sm text-white/80 space-y-2">
                 <li>
                   <a href="tel:+16479955467" className="hover:text-white transition-colors">

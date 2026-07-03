@@ -32,6 +32,36 @@ const services: InsertService[] = [
     featured: true,
     sortOrder: 12,
   },
+  {
+    name: "Japanese Hair Straightening",
+    category: "Signature Treatments",
+    description:
+      "Permanent thermal straightening for silky-smooth, pin-straight hair that lasts. Ideal for resistant curl or frizz.",
+    duration: "3 hr",
+    priceFrom: "$350",
+    featured: false,
+    sortOrder: 13,
+  },
+  {
+    name: "Protein & Collagen Treatment",
+    category: "Signature Treatments",
+    description:
+      "A strengthening protein and collagen treatment that rebuilds and fortifies weak, damaged strands.",
+    duration: "45 min",
+    priceFrom: "$110",
+    featured: false,
+    sortOrder: 14,
+  },
+  {
+    name: "Deep Conditioning & Hair Treatment",
+    category: "Signature Treatments",
+    description:
+      "An intensive conditioning treatment that hydrates, softens, and revives dry or stressed hair.",
+    duration: "30 min",
+    priceFrom: "$65",
+    featured: false,
+    sortOrder: 15,
+  },
 
   // Haircuts & Styling
   {
@@ -151,7 +181,7 @@ const services: InsertService[] = [
     category: "Hair Coloring",
     description: "Touch up your roots and refresh your ends. Add a blow dry for $25.",
     duration: "1 hr 30 min",
-    priceFrom: "$85",
+    priceFrom: "$110",
     featured: false,
     sortOrder: 42,
   },
@@ -211,24 +241,6 @@ const services: InsertService[] = [
     featured: false,
     sortOrder: 50,
   },
-  {
-    name: "Deep Conditioning & Hair Treatment",
-    category: "Specialty Services",
-    description: "An intensive conditioning treatment that hydrates, softens, and revives dry or stressed hair.",
-    duration: "30 min",
-    priceFrom: "$45+",
-    featured: false,
-    sortOrder: 51,
-  },
-  {
-    name: "Protein & Collagen Treatment",
-    category: "Specialty Services",
-    description: "A strengthening protein and collagen treatment that rebuilds and fortifies weak, damaged strands.",
-    duration: "45 min",
-    priceFrom: "$60+",
-    featured: false,
-    sortOrder: 52,
-  },
 
   // Hair Extensions
   {
@@ -278,7 +290,7 @@ const services: InsertService[] = [
     duration: "15 min",
     priceFrom: "Free",
     featured: false,
-    sortOrder: 70,
+    sortOrder: 1,
   },
 ];
 

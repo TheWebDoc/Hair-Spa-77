@@ -1,5 +1,6 @@
 import { Layout } from "@/components/layout/Layout";
 import { Link } from "wouter";
+import heroImage from "@/assets/hero-moroccan-oil.png";
 import { Button } from "@/components/ui/button";
 import { Star } from "lucide-react";
 import { useListServices, getListServicesQueryKey } from "@workspace/api-client-react";
@@ -25,27 +26,47 @@ export default function Home() {
         </div>
 
         <div className="container mx-auto px-6 md:px-12 relative z-10">
-          <div className="max-w-2xl animate-in fade-in slide-in-from-bottom-8 duration-1000">
-            <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-6 block">
-              Toronto's Luxury Hair Retreat
-            </span>
-            <h1 className="text-5xl md:text-7xl font-serif text-foreground leading-[1.1] mb-8">
-              Treat your hair as something to be <span className="italic text-clay">nurtured</span>.
-            </h1>
-            <p className="text-lg text-foreground/80 mb-10 max-w-xl leading-relaxed">
-              A calm, sensorial retreat where craft and care come first. We specialize in healthy, restorative hair treatments in the heart of Cabbagetown.
-            </p>
-            <div className="flex flex-wrap gap-4">
-              <Link href="/booking">
-                <Button className="rounded-none bg-secondary hover:bg-secondary/90 text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
-                  Book an Appointment
-                </Button>
-              </Link>
-              <Link href="/services">
-                <Button variant="outline" className="rounded-none border-primary text-primary hover:bg-primary hover:text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
-                  Explore Treatments
-                </Button>
-              </Link>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <div className="max-w-2xl animate-in fade-in slide-in-from-bottom-8 duration-1000">
+              <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-6 block">
+                Toronto's Restorative Hair Salon
+              </span>
+              <h1 className="text-5xl md:text-7xl font-serif text-foreground leading-[1.1] mb-8">
+                Treat your hair as something to be <span className="italic text-clay">nurtured</span>.
+              </h1>
+              <p className="text-lg text-foreground/80 mb-10 max-w-xl leading-relaxed">
+                A calm, grounded salon where craft and care come first. We specialize in healthy, restorative hair treatments tailored to you, in the heart of Cabbagetown.
+              </p>
+              <div className="flex flex-wrap gap-4">
+                <Link href="/booking">
+                  <Button className="rounded-none bg-secondary hover:bg-secondary/90 text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
+                    Book an Appointment
+                  </Button>
+                </Link>
+                <Link href="/services">
+                  <Button variant="outline" className="rounded-none border-primary text-primary hover:bg-primary hover:text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
+                    Explore Treatments
+                  </Button>
+                </Link>
+              </div>
+              <div className="flex flex-wrap gap-2 mt-10">
+                {["Hijab Friendly", "Organic & Vegan Colours", "Curly Specialist", "All Textures", "Everyone Welcome"].map((tag) => (
+                  <span key={tag} className="text-[11px] uppercase tracking-widest border border-jade/30 text-jade px-3 py-1.5">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </div>
+            <div className="relative hidden lg:block animate-in fade-in duration-1000">
+              <div className="relative z-10 overflow-hidden shadow-2xl max-w-md ml-auto">
+                <img
+                  src={heroImage}
+                  alt="Moroccan argan oil hair products beside long, healthy hair worn down"
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+              <div className="absolute -bottom-6 right-[26rem] w-28 h-28 bg-clay/20 z-0"></div>
+              <div className="absolute -top-8 -right-6 w-44 h-44 border border-jade/40 z-0"></div>
             </div>
           </div>
         </div>
@@ -103,11 +124,11 @@ export default function Home() {
                 Our Philosophy
               </span>
               <h2 className="text-4xl md:text-5xl font-serif text-foreground mb-8 leading-tight">
-                Never Clinical. Always <span className="italic text-clay">Restorative</span>.
+                Tailored to You. Always <span className="italic text-clay">Restorative</span>.
               </h2>
               <div className="space-y-6 text-foreground/70 leading-relaxed text-lg font-light">
                 <p>
-                  Hair Spa Salon Toronto was born from a simple belief: hair care should be an act of self-care. We've moved away from the clinical, rushed salon experience to create a Moroccan-inspired sanctuary.
+                  Hair Spa Salon Toronto was born from a simple belief: hair care should be an act of self-care. We've moved away from the rushed, mainstream salon experience to create a Moroccan-inspired salon that's personal, unhurried, and welcoming to everyone.
                 </p>
                 <p>
                   Our signature treatments—Nanoplastia, Hair Botox, and Keratin—are performed using premium professional products that restore your hair from the inside out, leaving it visibly healthier, stronger, and effortlessly beautiful.
@@ -249,7 +270,7 @@ export default function Home() {
           </p>
           <Link href="/booking">
             <Button className="rounded-none bg-secondary hover:bg-secondary/90 text-white tracking-widest uppercase text-sm px-10 py-6 h-auto transition-all duration-300">
-              Book Your Retreat
+              Book Your Appointment
             </Button>
           </Link>
         </div>

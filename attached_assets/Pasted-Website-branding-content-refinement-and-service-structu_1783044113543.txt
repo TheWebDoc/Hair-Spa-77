@@ -1,0 +1,42 @@
+Website branding, content refinement, and service structure updates were finalized to improve the new salon platform.
+
+Refined Brand Identity
+Terminology shifted away from clinical and retreat references to emphasize restorative, inclusive language. Labels for diverse service offerings were confirmed to better attract a wider client base.
+
+Service Menu Optimization
+Services were consolidated into a signature section with updated pricing and strategic placement for consultations. This menu overhaul serves as the primary organizational decision for the new platform.
+
+
+Decisions
+Aligned
+Removal of retreat and clinical terminology Website copy will replace "retreat" and "clinical" references with "tailored," "personalized," "restorative," and "authentic self" language to better reflect the salon brand.
+Expanded inclusive and specialized service offerings The service catalog is expanded to include "hijab friendly," "organic/vegan colors," "Japanese hair straightening," "collagen and protein treatments," and "deep scalp and hair conditioning."
+Updated service organization and pricing structure Consultations will be moved to the top of the services list, treatments will be consolidated into the signature section, and pricing for specific treatments and touch-ups is adjusted.
+
+We've updated the Decisions section using your feedback.
+Let us know what you think: Helpful or Not Helpful
+
+
+Next steps
+[Website Doctor] Add Product Image: Insert a photo of Moroccan oil products next to the hair treatment page copy.
+[Website Doctor] Remove Retreat References: Delete all occurrences of the word retreat from the website text.
+[Website Doctor] Update Services Tags: Add hijab friendly, organic vegan hair colors, and curly specialist tags to the website.
+[Website Doctor] Add Hair Treatments: Include collagen, protein, and deep scalp and hair conditioning treatments in the specialty services section.
+[Website Doctor] Adjust Pricing: Update the root touchup and refresh ends service price to 110 dollars.
+[Website Doctor] Reorganize Services: Move the hair service consultation section to the beginning of the services page.
+[Website Doctor] Add Japanese Straightening: Include Japanese hair straightening at 350 dollars per session in the specialty services section.
+[Website Doctor] Update Urban Hair Services: Add Japanese hair straightening to the Urban Hair website.
+[Website Doctor] Edit Copy: Remove the word clinical from the website text and replace it with restorative, tailored, and personalized language.
+[Website Doctor] Update Our Story: Revise the Our Story section to describe the salon as a calm, grounded place to be your authentic self and state that everyone is welcome.
+[Website Doctor] Add Inclusivity Logo: Include an inclusivity flag or logo on the website.
+[Website Doctor] Update Urban Hair Inclusivity: Add an inclusivity flag or logo to the Urban Hair website.
+[nano khoury] Create Netlify Account: Register a new account on Netlify using the hairspa 77 email address.
+
+
+Details
+Website Imagery and Terminology Adjustments: nano khoury requested the removal of the word "retreat" from all website copy, including the phrase "Toronto Luxury Hair Retreat," because the term implies a spa environment rather than a salon. To replace the current image on the first page, nano khoury wants to feature a picture of Moroccan oil products, specifically showing a person with their hair down (00:00:00) (00:14:20). Additionally, nano khoury requested the removal of the term "clinical" from the website, noting that they prefer the salon to be described as "always restorative" (00:08:51) (00:14:20).
+Inclusivity and Niche Service Offerings: nano khoury emphasized the importance of establishing a welcoming environment for all clients, specifically requesting that the website state that everyone, including transgender and LGBT individuals, is welcome (00:12:20). To align the new website with the Urban Hair site, nano khoury requested the addition of labels such as "hijab friendly," "organic hair colors," "vegan," "curly specialist," and "all textures," noting that these niche offerings are critical for attracting clients (00:02:17) (00:19:31). Website Doctor confirmed these details would be mirrored from the Urban Hair site to the new site (00:03:14) (00:19:31).
+Service Menu Structure and Additions: nano khoury requested that all hair treatments, including nanoplastia, hair botox, keratin, protein, collagen, and deep conditioning, be consolidated into a single "signature treatments" section (00:05:37) (00:18:26). They also requested to add "Japanese hair straightening" to this section at a starting price of $350 per session (00:07:45). nano khoury further requested that the "hair service consultation" option be moved to the very beginning of the services page, placing it between the signature treatments and hair cutting and styling sections (00:06:32).
+Pricing Updates for Services: nano khoury specified several pricing updates for the menu. "Root color and toner" is set at $85, while "root touchup and refreshing ends" is set at $110 (00:04:14). "Root touchup bleach toner" is confirmed at $185 (00:05:37). Regarding treatments, the "deep conditioning hair treatment" starts at $65, and the "protein and collagen treatment" starts at $110 (00:06:32).
+"Our Story" Content Refinement: To replace the excluded term "clinical," nano khoury and Website Doctor discussed framing the salon as an "escape from the mainstream salons" (00:10:14). nano khoury wants to include the phrase "a calm, grounded place to be your authentic self" on the "Our Story" page to emphasize a non-judgmental environment, potentially accompanied by a flag or logo to signify inclusivity (00:11:15). They also agreed to describe the salon experience as "always restorative," "tailored," and "personalized" to communicate that the services are suited to the client's daily lifestyle (00:15:36).
+Netlify Account Setup: Website Doctor instructed nano khoury to register for a new account on Netlify to facilitate the website setup. They specified that nano khoury should use the "hairspa 77" email address to create this account, ensuring it is separate from the existing Urban Hair account (00:21:07).

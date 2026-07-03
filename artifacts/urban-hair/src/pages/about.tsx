@@ -15,7 +15,7 @@ export default function About() {
             Our Story
           </span>
           <h1 className="text-5xl md:text-7xl font-serif text-white leading-tight mb-8">
-            Craft. Care. <span className="italic text-clay">Sanctuary</span>.
+            Craft. Care. <span className="italic text-clay">Authenticity</span>.
           </h1>
           <p className="text-lg text-primary-foreground/80 leading-relaxed">
             Hair Spa Salon Toronto is a high-end hair spa for people who treat their hair as something to be nurtured. We believe that true beauty stems from health, and our approach is rooted in restorative, results-driven care.
@@ -29,15 +29,25 @@ export default function About() {
           <div className="flex flex-col md:flex-row items-center gap-16 md:gap-24">
             <div className="w-full md:w-1/2">
               <h2 className="text-3xl md:text-5xl font-serif text-primary mb-8 leading-tight">
-                An <span className="italic text-clay">escape</span> from the clinical salon.
+                An <span className="italic text-clay">escape</span> from the mainstream salons.
               </h2>
               <div className="space-y-6 text-foreground/70 leading-relaxed font-light text-lg">
                 <p>
-                  Located in the heart of Toronto's historic Cabbagetown, Hair Spa Salon Toronto was designed to be a sensorial retreat. We drew inspiration from Moroccan spa culture—where warmth, intention, and craft take center stage.
+                  Located in the heart of Toronto's historic Cabbagetown, Hair Spa Salon Toronto was designed to be a calm, grounded place to be your authentic self. We drew inspiration from Moroccan spa culture—where warmth, intention, and craft take center stage.
                 </p>
                 <p>
-                  We noticed that traditional salons often felt rushed, loud, and clinical. We wanted to create the exact opposite: a calm, grounded environment where you can truly exhale while we restore your hair to its healthiest state.
+                  We noticed that mainstream salons often felt rushed, loud, and impersonal. We wanted to create the exact opposite: a calm, grounded environment where you can truly exhale and be your authentic self while we restore your hair to its healthiest state.
                 </p>
+                <p>
+                  Everyone is welcome in our chairs — all hair types and textures, all faiths, and our LGBTQ+ and transgender community. Hijab-friendly appointments are always available.
+                </p>
+                <div className="flex items-center gap-3 pt-2">
+                  <span
+                    aria-hidden="true"
+                    className="h-2 w-24 rounded-full bg-[linear-gradient(90deg,#e40303,#ff8c00,#ffed00,#008026,#24408e,#732982)]"
+                  ></span>
+                  <span className="text-xs uppercase tracking-widest text-foreground/60">Everyone Welcome</span>
+                </div>
               </div>
             </div>
             <div className="w-full md:w-1/2 relative">

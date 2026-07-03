@@ -24,3 +24,9 @@ id = "NnFLFOkNvLt0j1qC2dtGT"
 uri = "file://artifacts/urban-hair/src/assets/images/texture.png"
 type = "image"
 title = "Moroccan Texture"
+
+[[generated]]
+id = "lKfPN-R0kbffbDE-Mj3Eg"
+uri = "file://artifacts/urban-hair/src/assets/hero-moroccan-oil.png"
+type = "image"
+title = "moroccan oil hero image"

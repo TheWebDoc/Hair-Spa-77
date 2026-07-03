@@ -71,6 +71,13 @@ export default function Services() {
           <p className="text-lg text-foreground/70 font-light leading-relaxed">
             Our specialized services are tailored to restore, strengthen, and beautify. We prioritize the structural integrity of your hair above all else.
           </p>
+          <div className="flex flex-wrap justify-center gap-2 mt-8">
+            {["Hijab Friendly", "Organic & Vegan Colours", "Curly Specialist", "All Textures", "Everyone Welcome"].map((tag) => (
+              <span key={tag} className="text-[11px] uppercase tracking-widest border border-jade/30 text-jade px-3 py-1.5">
+                {tag}
+              </span>
+            ))}
+          </div>
         </div>
       </section>
 
