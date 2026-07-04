@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "hxP3PnodTIQ_QKD9dXSgn"
@@ -30,3 +29,9 @@ id = "lKfPN-R0kbffbDE-Mj3Eg"
 uri = "file://artifacts/urban-hair/src/assets/hero-moroccan-oil.png"
 type = "image"
 title = "moroccan oil hero image"
+
+[[outputs]]
+id = "fTXiLIO8e2W8--Dxfl_T7"
+uri = "file://exports/hair-spa-salon-toronto.zip"
+type = "unspecified"
+title = "Hair Spa Salon Toronto — project files"
