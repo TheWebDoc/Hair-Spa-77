@@ -152,7 +152,7 @@ const services: InsertService[] = [
     category: "Wash, Blow Dry & Updos",
     description: "A relaxing wash followed by a smooth, polished blow dry.",
     duration: "30 min",
-    priceFrom: "$50+",
+    priceFrom: "$45+",
     featured: false,
     sortOrder: 30,
   },
