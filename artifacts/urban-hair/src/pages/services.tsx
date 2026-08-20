@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Layout } from "@/components/layout/Layout";
 import { Link } from "wouter";
-import { useListServices, useListServiceCategories, getListServicesQueryKey, getListServiceCategoriesQueryKey } from "@workspace/api-client-react";
+import { useListServices, getListServicesQueryKey, type Service } from "@workspace/api-client-react";
 import { Button } from "@/components/ui/button";
 
 function slugify(value: string): string {
@@ -13,23 +13,30 @@ function slugify(value: string): string {
 }
 
 export default function Services() {
-  const { data: categories, isLoading: loadingCategories } = useListServiceCategories({ 
-    query: { queryKey: getListServiceCategoriesQueryKey() } 
-  });
   const { data: services, isLoading: loadingServices } = useListServices({ 
     query: { queryKey: getListServicesQueryKey() } 
   });
 
-  const isLoading = loadingCategories || loadingServices;
+  const isLoading = loadingServices;
 
   const groupedServices = useMemo(
-    () =>
-      categories?.map(cat => ({
-        ...cat,
-        slug: slugify(cat.category),
-        items: services?.filter(s => s.category === cat.category) || []
-      })).filter(cat => cat.items.length > 0) || [],
-    [categories, services]
+    () => {
+      const groups = new Map<string, Service[]>();
+
+      services?.forEach((service) => {
+        const categoryServices = groups.get(service.category) ?? [];
+        categoryServices.push(service);
+        groups.set(service.category, categoryServices);
+      });
+
+      return Array.from(groups, ([category, items]) => ({
+        category,
+        count: items.length,
+        slug: slugify(category),
+        items,
+      }));
+    },
+    [services],
   );
 
   const [activeSlug, setActiveSlug] = useState<string>("");
