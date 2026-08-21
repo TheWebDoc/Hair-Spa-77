@@ -31,6 +31,10 @@ const PAGE_META: Record<string, { title: string; description: string }> = {
     title: "Hair Care Blog | Hair Spa Salon Toronto",
     description: "Helpful hair-care advice from Hair Spa Salon Toronto, including guidance on Botox hair treatments, frizz, shine, and manageability.",
   },
+  "/blog/botox-hair-treatment-toronto": {
+    title: "Why Get a Botox Hair Treatment in Toronto? | Hair Spa Salon",
+    description: "Learn what hair Botox is, who may benefit, and how it compares with keratin treatments at Hair Spa Salon Toronto.",
+  },
 };
 
 export function SEO() {
