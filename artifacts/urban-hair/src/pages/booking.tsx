@@ -10,7 +10,7 @@ export default function Booking() {
               Reserve Your Time
             </span>
             <h1 className="text-5xl font-serif text-primary mb-6">
-              Book an <span className="italic text-clay">Appointment</span>
+              Book a Hair Appointment in Toronto
             </h1>
             <p className="text-foreground/70 font-light max-w-xl mx-auto">
               Pick a time that suits you using our live booking calendar below. If you'd rather not wait, text your request to{" "}

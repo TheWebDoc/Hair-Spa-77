@@ -3,12 +3,14 @@ import { Link, useLocation } from "wouter";
 import { Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
+import { SEO } from "@/components/SEO";
 
 const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/about", label: "Our Story" },
   { href: "/services", label: "Services" },
   { href: "/faq", label: "FAQ" },
+  { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -37,6 +39,7 @@ export function Layout({ children }: { children: ReactNode }) {
 
   return (
     <div className="min-h-[100dvh] flex flex-col w-full selection:bg-secondary selection:text-white">
+      <SEO />
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 border-b border-transparent ${
           isScrolled 

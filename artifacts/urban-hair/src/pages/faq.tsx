@@ -47,7 +47,7 @@ export default function FAQ() {
             <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-6 block">
               Knowledge
             </span>
-            <h1 className="text-5xl font-serif text-primary mb-6">Frequently <span className="italic text-clay">Asked</span> Questions</h1>
+            <h1 className="text-5xl font-serif text-primary mb-6">Toronto Hair Salon FAQs</h1>
             <p className="text-foreground/70 font-light text-lg">
               Everything you need to know about our treatments, booking, and philosophy.
             </p>

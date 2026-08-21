@@ -10,6 +10,7 @@ import Services from "@/pages/services";
 import Booking from "@/pages/booking";
 import Contact from "@/pages/contact";
 import FAQ from "@/pages/faq";
+import Blog from "@/pages/blog";
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -29,6 +30,7 @@ function Router() {
       <Route path="/booking" component={Booking} />
       <Route path="/contact" component={Contact} />
       <Route path="/faq" component={FAQ} />
+      <Route path="/blog" component={Blog} />
       <Route component={NotFound} />
     </Switch>
   );

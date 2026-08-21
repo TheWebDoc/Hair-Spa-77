@@ -54,7 +54,7 @@ export default function Contact() {
             <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-6 block">
               Get in Touch
             </span>
-            <h1 className="text-5xl font-serif text-primary mb-6">Visit Our <span className="italic text-clay">Salon</span></h1>
+            <h1 className="text-5xl font-serif text-primary mb-6">Contact Hair Spa Salon Toronto</h1>
             <p className="text-foreground/70 font-light max-w-2xl mx-auto">
               We look forward to welcoming you to Hair Spa Salon Toronto. Whether you have questions about our services or need assistance booking, our team is here to help.
             </p>

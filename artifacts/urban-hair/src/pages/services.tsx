@@ -73,7 +73,7 @@ export default function Services() {
             The Menu
           </span>
           <h1 className="text-5xl md:text-7xl font-serif text-primary leading-tight mb-8">
-            <span className="italic text-clay">Restorative</span> Treatments
+            Hair Salon Services in Toronto
           </h1>
           <p className="text-lg text-foreground/70 font-light leading-relaxed">
             Our specialized services are tailored to restore, strengthen, and beautify. We prioritize the structural integrity of your hair above all else.

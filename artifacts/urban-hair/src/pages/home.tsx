@@ -32,7 +32,7 @@ export default function Home() {
                 Toronto's Restorative Hair Salon
               </span>
               <h1 className="text-5xl md:text-7xl font-serif text-foreground leading-[1.1] mb-8">
-                Treat your hair as something to be <span className="italic text-clay">nurtured</span>.
+                Luxury Hair Spa Salon in Toronto
               </h1>
               <p className="text-lg text-foreground/80 mb-10 max-w-xl leading-relaxed">
                 A calm, grounded salon where craft and care come first. We specialize in healthy, restorative hair treatments tailored to you, in the heart of Cabbagetown.
