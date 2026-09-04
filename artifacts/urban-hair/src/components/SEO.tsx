@@ -4,15 +4,15 @@ const SITE_URL = "https://hairspa77.com";
 
 const PAGE_META: Record<string, { title: string; description: string }> = {
   "/": {
-    title: "Luxury Hair Spa Salon in Toronto | Hair Spa Salon",
+    title: "Luxury Hair Spa Salon in Toronto, ON | Hair Spa 77",
     description: "Luxury hair spa salon in Toronto's Cabbagetown for restorative treatments, cuts, colour, styling, and personalized hair care.",
   },
   "/about": {
-    title: "Our Story | Hair Spa Salon Toronto",
+    title: "About Hair Spa 77 | Luxury Hair Salon Toronto",
     description: "Discover the story and restorative hair-care philosophy behind Hair Spa Salon Toronto in Cabbagetown.",
   },
   "/services": {
-    title: "Hair Salon Services in Toronto | Hair Spa Salon",
+    title: "Hair Spa Services in Toronto | Hair Spa 77",
     description: "Explore restorative hair treatments, haircuts, colour, styling, extensions, and consultations at our Toronto hair salon.",
   },
   "/booking": {
@@ -34,6 +34,10 @@ const PAGE_META: Record<string, { title: string; description: string }> = {
   "/blog/botox-hair-treatment-toronto": {
     title: "Why Get a Botox Hair Treatment in Toronto? | Hair Spa Salon",
     description: "Learn what hair Botox is, who may benefit, and how it compares with keratin treatments at Hair Spa Salon Toronto.",
+  },
+  "/blog/hair-colour-treatment-toronto": {
+    title: "Hair Colour Treatment Toronto: A Complete Guide | Hair Spa 77",
+    description: "A practical guide to choosing, preparing for, and maintaining a personalized hair colour treatment in Toronto.",
   },
 };
 

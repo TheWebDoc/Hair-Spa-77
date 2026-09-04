@@ -17,4 +17,13 @@ export const BLOG_POSTS: BlogPost[] = [
     published: "August 2026",
     readTime: "6 min read",
   },
+  {
+    slug: "hair-colour-treatment-toronto",
+    title: "Hair Colour Treatment Toronto: A Complete Guide",
+    excerpt:
+      "How to choose a colour direction, prepare for your appointment, and maintain beautiful colour while respecting your hair’s condition.",
+    category: "Hair Colour",
+    published: "September 2026",
+    readTime: "7 min read",
+  },
 ];

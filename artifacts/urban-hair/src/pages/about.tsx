@@ -15,7 +15,7 @@ export default function About() {
             Our Story
           </span>
           <h1 className="text-5xl md:text-7xl font-serif text-white leading-tight mb-8">
-            Our Story at Hair Spa Salon Toronto
+            About Hair Spa 77
           </h1>
           <p className="text-lg text-primary-foreground/80 leading-relaxed">
             Hair Spa Salon Toronto is a high-end hair spa for people who treat their hair as something to be nurtured. We believe that true beauty stems from health, and our approach is rooted in restorative, results-driven care.
