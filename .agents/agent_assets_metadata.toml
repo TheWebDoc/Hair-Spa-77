@@ -35,10 +35,18 @@ id = "fTXiLIO8e2W8--Dxfl_T7"
 uri = "file://exports/hair-spa-salon-toronto.zip"
 type = "unspecified"
 title = "Hair Spa Salon Toronto — project files"
+logical_id = "36d542cc-a527-45df-8597-54166e469e4a"
 
 [[outputs]]
 id = "Y4bbZxWZTd1GhIpP22i4I"
 uri = "file://exports/hair-spa-netlify.zip"
 type = "unspecified"
-title = "Hair Spa Salon Toronto — SEO Netlify ZIP"
-description = "Latest Netlify-ready package with the SEO updates, blog archive, Botox article page, sitemap, robots.txt, Google verification file, routing, and bundled service menu."
+title = "Hair Spa Salon Toronto — Latest Netlify ZIP"
+description = "Latest static Netlify package with the SEO updates, homepage content improvements, two blog articles, sitemap, robots.txt, Google verification file, fixed Services page, and current service menu."
+logical_id = "07d6e110-fd83-437f-b575-d48af8bd8a3f"
+content_hash = "sha256:fa6ec1cdad770aa9fe949791258bf781f36d7e933775ee1812a61a9e7198f6ae"
+size = 1885419
+mtime_ms = 1788563359299
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:3f191137-37ec-42d5-9e62-392e4aa600be/07d6e110-fd83-437f-b575-d48af8bd8a3f/b4afc908-dd87-4578-87d1-abffffcd5a70"
+storage_version_token = "1788563363842805"
+content_type = "application/octet-stream"
