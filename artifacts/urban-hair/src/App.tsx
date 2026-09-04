@@ -32,8 +32,8 @@ function Router() {
       <Route path="/booking" component={Booking} />
       <Route path="/contact" component={Contact} />
       <Route path="/faq" component={FAQ} />
-      <Route path="/blog/:slug" component={Blog} />
       <Route path="/blog/hair-colour-treatment-toronto" component={ColourBlog} />
+      <Route path="/blog/botox-hair-treatment-toronto" component={Blog} />
       <Route path="/blog" component={BlogIndex} />
       <Route component={NotFound} />
     </Switch>

@@ -35,7 +35,7 @@ export default function Home() {
                 Luxury Hair Spa Salon in Toronto
               </h1>
               <p className="text-lg text-foreground/80 mb-10 max-w-xl leading-relaxed">
-                A calm, grounded salon where craft and care come first. We specialize in healthy, restorative hair treatments tailored to you, in the heart of Cabbagetown.
+                Welcome to Hair Spa 77, a luxury hair and scalp care salon in Toronto's Cabbagetown. Our personalized, unhurried approach is designed for guests seeking healthier hair, expert colour, restorative treatments, and thoughtful care for every texture.
               </p>
               <div className="flex flex-wrap gap-4">
                 <Link href="/booking">
@@ -245,6 +245,52 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Explore */}
+      <section className="py-24 bg-background">
+        <div className="container mx-auto px-6 md:px-12 max-w-6xl">
+          <div className="text-center max-w-3xl mx-auto mb-14">
+            <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-4 block">
+              Plan Your Visit
+            </span>
+            <h2 className="text-4xl md:text-5xl font-serif text-primary mb-6">
+              Explore Hair Care at Hair Spa 77
+            </h2>
+            <p className="text-foreground/70 font-light leading-relaxed">
+              Learn about our restorative approach, compare salon services, find answers to common questions, or reserve dedicated time with a Toronto stylist.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {[
+              { href: "/services", title: "Hair Spa Treatments", text: "Explore Hair Botox, Nanoplastia, keratin, colour, cuts, styling, and scalp care." },
+              { href: "/about", title: "Our Salon Story", text: "Discover the care, values, and restorative philosophy behind Hair Spa 77." },
+              { href: "/faq", title: "Salon FAQs", text: "Find clear answers about consultations, treatments, appointments, and deposits." },
+              { href: "/booking", title: "Book Your Appointment", text: "View live availability and reserve your personalized salon appointment." },
+            ].map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="group border border-border bg-card p-7 hover:border-secondary transition-colors"
+              >
+                <h3 className="text-xl font-serif text-primary group-hover:text-secondary transition-colors mb-3">
+                  {item.title}
+                </h3>
+                <p className="text-sm text-foreground/65 font-light leading-relaxed">{item.text}</p>
+                <span className="inline-block mt-5 text-xs uppercase tracking-widest text-clay">
+                  Explore <span aria-hidden="true">→</span>
+                </span>
+              </Link>
+            ))}
+          </div>
+          <div className="text-center mt-12">
+            <Link href="/booking">
+              <Button className="rounded-none bg-secondary hover:bg-secondary/90 text-white tracking-widest uppercase text-sm px-10 py-6 h-auto">
+                Book Your Appointment
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Testimonials */}
       <section className="py-24 md:py-32 bg-background">
         <div className="container mx-auto px-6 md:px-12">
@@ -263,6 +309,40 @@ export default function Home() {
             {REVIEWS.map((review) => (
               <GoogleReviewCard key={review.name} review={review} />
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Local details */}
+      <section className="py-20 bg-accent/30">
+        <div className="container mx-auto px-6 md:px-12 max-w-5xl">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+              <span className="text-secondary font-medium tracking-widest uppercase text-sm mb-4 block">
+                Cabbagetown, Toronto
+              </span>
+              <h2 className="text-4xl font-serif text-primary mb-6">Your Local Toronto Hair Spa</h2>
+              <p className="text-foreground/70 font-light leading-relaxed mb-6">
+                Visit Hair Spa 77 at 200A Carlton Street in Toronto's Cabbagetown neighbourhood. Our salon welcomes clients looking for restorative hair and scalp care, personalized colour, precision cuts, and a calm alternative to rushed mainstream salons.
+              </p>
+              <address className="not-italic text-foreground/80 leading-relaxed">
+                200A Carlton St, Toronto, ON M5A 2L1<br />
+                <a href="tel:+16479955467" className="text-clay hover:text-clay/80">(647) 995-5467</a>
+              </address>
+            </div>
+            <div className="border border-border bg-card p-8 md:p-10">
+              <h3 className="text-2xl font-serif text-primary mb-6">Salon Hours</h3>
+              <dl className="space-y-3 text-sm text-foreground/70">
+                <div className="flex justify-between gap-6"><dt>Monday</dt><dd>Closed</dd></div>
+                <div className="flex justify-between gap-6"><dt>Tuesday</dt><dd>10 AM – 6 PM</dd></div>
+                <div className="flex justify-between gap-6"><dt>Wednesday</dt><dd>By Appointment</dd></div>
+                <div className="flex justify-between gap-6"><dt>Thursday – Saturday</dt><dd>10 AM – 6 PM</dd></div>
+                <div className="flex justify-between gap-6"><dt>Sunday</dt><dd>11 AM – 3 PM</dd></div>
+              </dl>
+              <Link href="/booking" className="inline-block mt-8 text-clay uppercase tracking-widest text-sm font-medium">
+                Book Your Appointment <span aria-hidden="true">→</span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>
