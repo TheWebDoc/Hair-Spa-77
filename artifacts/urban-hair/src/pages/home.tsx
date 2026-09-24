@@ -37,6 +37,12 @@ export default function Home() {
               <p className="text-lg text-foreground/80 mb-10 max-w-xl leading-relaxed">
                 Welcome to Hair Spa 77, a luxury hair and scalp care salon in Toronto's Cabbagetown. Our personalized, unhurried approach is designed for guests seeking healthier hair, expert colour, restorative treatments, and thoughtful care for every texture.
               </p>
+              <div className="inline-flex items-center gap-3 border border-clay/40 bg-clay/5 px-5 py-3 mb-8">
+                <span className="font-serif text-3xl text-clay leading-none">15%</span>
+                <span className="text-xs md:text-sm uppercase tracking-widest text-primary">
+                  Off your first visit
+                </span>
+              </div>
               <div className="flex flex-wrap gap-4">
                 <Link href="/booking">
                   <Button className="rounded-none bg-secondary hover:bg-secondary/90 text-white tracking-widest uppercase text-sm px-8 py-6 h-auto">
