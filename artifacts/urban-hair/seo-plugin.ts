@@ -1,8 +1,8 @@
 import type { Plugin } from "vite";
 import { PAGE_META, SITE_URL } from "./src/data/pageMetadata";
 
-// Only this month's three priority pages receive source-level title output.
-const PRIORITY_ROUTES = ["/", "/about", "/services"];
+// Source-level metadata for the priority pages and newly added articles.
+const PRIORITY_ROUTES = ["/", "/about", "/services", "/blog/keratin-hair-treatment-toronto"];
 
 function escapeHtml(value: string) {
   return value.replace(/&/g, "&amp;").replace(/</g, "&lt;")

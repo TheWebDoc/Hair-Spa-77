@@ -9,6 +9,15 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "keratin-hair-treatment-toronto",
+    title: "Keratin Hair Treatment Toronto: Benefits & Aftercare",
+    excerpt:
+      "Explore keratin treatment benefits, suitability for different hair types, the salon process, and aftercare for smoother, more manageable hair.",
+    category: "Hair Treatments",
+    published: "November 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "botox-hair-treatment-toronto",
     title: "Why Get a Botox Hair Treatment in Toronto?",
     excerpt:

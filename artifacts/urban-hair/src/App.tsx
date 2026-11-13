@@ -13,6 +13,7 @@ import FAQ from "@/pages/faq";
 import Blog from "@/pages/blog";
 import BlogIndex from "@/pages/blog-index";
 import ColourBlog from "@/pages/blog-colour";
+import KeratinBlog from "@/pages/blog-keratin";
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -32,6 +33,7 @@ function Router() {
       <Route path="/booking" component={Booking} />
       <Route path="/contact" component={Contact} />
       <Route path="/faq" component={FAQ} />
+      <Route path="/blog/keratin-hair-treatment-toronto" component={KeratinBlog} />
       <Route path="/blog/hair-colour-treatment-toronto" component={ColourBlog} />
       <Route path="/blog/botox-hair-treatment-toronto" component={Blog} />
       <Route path="/blog" component={BlogIndex} />

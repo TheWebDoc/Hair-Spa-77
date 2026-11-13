@@ -2,6 +2,10 @@ export const SITE_URL = "https://hairspa77.com";
 
 // Shared by the browser and the HTML build so title tags stay consistent.
 export const PAGE_META: Record<string, { title: string; description: string }> = {
+  "/blog/keratin-hair-treatment-toronto": {
+    title: "Keratin Hair Treatment Toronto: Benefits & Aftercare",
+    description: "Learn about keratin hair treatments in Toronto, including benefits, suitability, the salon process, and aftercare guidance from Hair Spa 77.",
+  },
   "/": {
     title: "Hair Spa Salon in Toronto | Luxury Care | Hair Spa 77",
     description: "Luxury hair spa salon in Toronto's Cabbagetown for restorative treatments, cuts, colour, styling, and personalized hair care.",
