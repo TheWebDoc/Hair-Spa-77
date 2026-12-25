@@ -2,6 +2,10 @@ export const SITE_URL = "https://hairspa77.com";
 
 // Shared by the browser and the HTML build so title tags stay consistent.
 export const PAGE_META: Record<string, { title: string; description: string }> = {
+  /* SEO-HUB-POST:nanoplastia-treatment-guide-for-toronto-hair:START */
+  /* published 2026-12-25 */
+  "/blog/nanoplastia-treatment-guide-for-toronto-hair": { title: "Nanoplastia Toronto: Treatment, Benefits & Care Guide", description: "Considering nanoplastia in Toronto? Learn how this smoothing treatment works, who it suits, how it compares with keratin, and how to care for results." },
+  /* SEO-HUB-POST:nanoplastia-treatment-guide-for-toronto-hair:END */
   "/blog/keratin-hair-treatment-toronto": {
     title: "Keratin Hair Treatment Toronto: Benefits & Aftercare",
     description: "Learn about keratin hair treatments in Toronto, including benefits, suitability, the salon process, and aftercare guidance from Hair Spa 77.",

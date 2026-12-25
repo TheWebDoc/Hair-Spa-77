@@ -8,6 +8,10 @@ export type BlogPost = {
 };
 
 export const BLOG_POSTS: BlogPost[] = [
+  /* SEO-HUB-POST:nanoplastia-treatment-guide-for-toronto-hair:START */
+  /* published 2026-12-25 */
+  { slug: "nanoplastia-treatment-guide-for-toronto-hair", title: "Nanoplastia Treatment Guide for Toronto Hair", excerpt: "Considering nanoplastia in Toronto? Learn how this smoothing treatment works, who it suits, how it compares with keratin, and how to care for results.", category: "Hair Care", published: "December 2026", readTime: "6 min read" },
+  /* SEO-HUB-POST:nanoplastia-treatment-guide-for-toronto-hair:END */
   {
     slug: "keratin-hair-treatment-toronto",
     title: "Keratin Hair Treatment Toronto: Benefits & Aftercare",
