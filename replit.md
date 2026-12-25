@@ -47,6 +47,12 @@ Business details: 200A Carlton St, Toronto ON M5A 2L1 (Cabbagetown); only ONE ph
 
 Footer is a clean 3-column layout (brand+contact, hours, Visit Us) with an embedded Google Maps iframe showing the pin + a separate "Open in Google Maps" link (iframe is NOT nested in an anchor — invalid HTML). Interactions: global `cursor: pointer` on buttons/links/labels in index.css; clicking the current page's nav tab (or logo) smooth-scrolls to top via `handleNavClick` in Layout.tsx.
 
+## Netlify (live site hairspa77.com)
+
+- `netlify.toml` runs `artifacts/urban-hair/scripts/netlify-build.mjs`, which builds one HTML file per App.tsx route and BLOG_POSTS entry.
+- The live services menu is `artifacts/urban-hair/data/services.json`. Netlify has no database, so menu changes must be made in this file as well as `lib/db/src/seed.ts`.
+- The contact form uses Netlify Forms on Netlify only (`public/__forms.html` field names must match `contact.tsx`); the Replit app still uses the API. Booking is the Google Calendar embed.
+
 ## User preferences
 
 _Populate as you build — explicit user instructions worth remembering across sessions._

@@ -1,11 +1,12 @@
 import { useEffect } from "react";
 import { useLocation } from "wouter";
-import { PAGE_META, SITE_URL } from "@/data/pageMetadata";
+import { SITE_URL } from "@/data/pageMetadata";
+import { getRouteMeta } from "@/data/routeMeta";
 
 export function SEO() {
   const [pathname] = useLocation();
   const location = pathname.replace(/\/$/, "") || "/";
-  const meta = PAGE_META[location] ?? {
+  const meta = getRouteMeta(location) ?? {
     title: "Hair Spa Salon Toronto",
     description: "Hair Spa Salon Toronto in Cabbagetown offers restorative treatments, cuts, colour, and styling.",
   };

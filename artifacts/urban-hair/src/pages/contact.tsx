@@ -16,9 +16,24 @@ const contactSchema = z.object({
 
 type ContactFormValues = z.infer<typeof contactSchema>;
 
+// Set by the Netlify build, which has no API server.
+const useNetlifyForms = import.meta.env.VITE_NETLIFY_FORMS === "true";
+
+async function sendToNetlify(data: ContactFormValues) {
+  const response = await fetch("/__forms.html", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ "form-name": "contact", ...data, notes: data.notes ?? "" }).toString(),
+  });
+  if (!response.ok) throw new Error(`Form submission failed: ${response.status}`);
+}
+
 export default function Contact() {
   const [isSuccess, setIsSuccess] = useState(false);
-  const { mutate: submitMessage, isPending } = useCreateContactMessage();
+  const { mutate: submitMessage, isPending: isSavingMessage } = useCreateContactMessage();
+  const [isSending, setIsSending] = useState(false);
+  const [hasFailed, setHasFailed] = useState(false);
+  const isPending = isSavingMessage || isSending;
 
   const {
     register,
@@ -36,14 +51,21 @@ export default function Contact() {
     }
   });
 
+  const onSuccess = () => {
+    setIsSuccess(true);
+    reset();
+    setTimeout(() => setIsSuccess(false), 5000);
+  };
+  const onError = () => setHasFailed(true);
+
   const onSubmit = (data: ContactFormValues) => {
-    submitMessage({ data: { ...data, notes: data.notes || undefined } }, {
-      onSuccess: () => {
-        setIsSuccess(true);
-        reset();
-        setTimeout(() => setIsSuccess(false), 5000);
-      }
-    });
+    setHasFailed(false);
+    if (useNetlifyForms) {
+      setIsSending(true);
+      sendToNetlify(data).then(onSuccess, onError).finally(() => setIsSending(false));
+      return;
+    }
+    submitMessage({ data: { ...data, notes: data.notes || undefined } }, { onSuccess, onError });
   };
 
   return (
@@ -169,6 +191,12 @@ export default function Contact() {
                     ></textarea>
                     {errors.notes && <span className="text-xs text-destructive">{errors.notes.message}</span>}
                   </div>
+
+                  {hasFailed && (
+                    <p role="alert" className="text-sm text-destructive">
+                      Your message could not be sent. Please try again, or call or text (647) 995-5467.
+                    </p>
+                  )}
 
                   <Button 
                     type="submit" 

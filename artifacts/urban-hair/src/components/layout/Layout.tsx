@@ -15,7 +15,9 @@ const NAV_LINKS = [
 ];
 
 export function Layout({ children }: { children: ReactNode }) {
-  const [location] = useLocation();
+  const [path] = useLocation();
+  // Netlify serves pages with a trailing slash (/booking/).
+  const location = path.replace(/(.)\/$/, "$1");
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
